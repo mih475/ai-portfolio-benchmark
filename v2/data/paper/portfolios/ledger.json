@@ -825,5 +825,99 @@
       "value": 9676.23,
       "cum_ret": -0.032377
     }
+  },
+  {
+    "date": "2026-12-02",
+    "agents": {
+      "claude_aggressive": {
+        "value": 10042.18,
+        "day_ret": 0.002143,
+        "cum_ret": 0.004218,
+        "cash_pct": 70.8,
+        "n_positions": 3,
+        "positions": [
+          "IMVT",
+          "PENN",
+          "U"
+        ],
+        "max_drawdown": 0.017454,
+        "fills_today": [],
+        "pending_next_open": [
+          {
+            "action": "BUY",
+            "ticker": "ERAS",
+            "allocation_pct": 10
+          },
+          {
+            "action": "BUY",
+            "ticker": "CELH",
+            "allocation_pct": 8
+          }
+        ]
+      },
+      "random_control": {
+        "value": 10804.55,
+        "day_ret": 0.046509,
+        "cum_ret": 0.080455,
+        "cash_pct": 38.5,
+        "n_positions": 6,
+        "positions": [
+          "ASAN",
+          "CELH",
+          "GTLB",
+          "HPQ",
+          "NTLA",
+          "RUN"
+        ],
+        "max_drawdown": 0.011317,
+        "fills_today": [
+          {
+            "action": "SELL",
+            "ticker": "ARWR",
+            "shares": 32.4656,
+            "price": 54.0959,
+            "trigger": "TAKE_PROFIT"
+          },
+          {
+            "action": "SELL",
+            "ticker": "RIVN",
+            "shares": 123.2197,
+            "price": 12.3654,
+            "trigger": "TAKE_PROFIT"
+          }
+        ],
+        "pending_next_open": [
+          {
+            "action": "SELL",
+            "ticker": "CELH",
+            "allocation_pct": 100
+          },
+          {
+            "action": "SELL",
+            "ticker": "NTLA",
+            "allocation_pct": 100
+          },
+          {
+            "action": "SELL",
+            "ticker": "RUN",
+            "allocation_pct": 100
+          },
+          {
+            "action": "BUY",
+            "ticker": "CPRI",
+            "allocation_pct": 7.42
+          },
+          {
+            "action": "BUY",
+            "ticker": "CHPT",
+            "allocation_pct": 8.28
+          }
+        ]
+      }
+    },
+    "spy": {
+      "value": 9815.59,
+      "cum_ret": -0.018441
+    }
   }
 ]

@@ -1,6 +1,6 @@
 [
   {
-    "date": "2026-11-27",
+    "date": "2026-12-02",
     "cash": 7108.7,
     "positions": {
       "PENN": {
@@ -10,9 +10,9 @@
         "entry_date": "2026-11-24",
         "stop_loss_price": 16.9817,
         "take_profit_price": 23.073,
-        "current_price": 19.360000610351562,
-        "unrealized_pnl": 48.18342096246308,
-        "unrealized_pnl_pct": 0.048845003377950495
+        "current_price": 18.59000015258789,
+        "unrealized_pnl": 7.032987198615729,
+        "unrealized_pnl_pct": 0.007129553622626532
       },
       "U": {
         "ticker": "U",
@@ -21,9 +21,9 @@
         "entry_date": "2026-11-25",
         "stop_loss_price": 43.1451,
         "take_profit_price": 58.621,
-        "current_price": 50.29999923706055,
-        "unrealized_pnl": 71.33735873377613,
-        "unrealized_pnl_pct": 0.07256783484290075
+        "current_price": 52.39500045776367,
+        "unrealized_pnl": 115.25246426197437,
+        "unrealized_pnl_pct": 0.11724041848833339
       },
       "IMVT": {
         "ticker": "IMVT",
@@ -32,14 +32,14 @@
         "entry_date": "2026-11-25",
         "stop_loss_price": 31.7748,
         "take_profit_price": 45.8969,
-        "current_price": 36.95000076293945,
-        "unrealized_pnl": 36.63249574918548,
-        "unrealized_pnl_pct": 0.04658509523894289
+        "current_price": 37.790000915527344,
+        "unrealized_pnl": 55.34185778778259,
+        "unrealized_pnl_pct": 0.07037756131593106
       }
     },
-    "portfolio_value": 10020.71,
-    "daily_return": 0.011235,
-    "cumulative_return": 0.002071,
+    "portfolio_value": 10042.18,
+    "daily_return": 0.002143,
+    "cumulative_return": 0.004218,
     "transactions_today": []
   }
 ]
