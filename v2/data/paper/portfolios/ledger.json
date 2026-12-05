@@ -1030,5 +1030,78 @@
       "value": 9821.71,
       "cum_ret": -0.017829
     }
+  },
+  {
+    "date": "2026-12-04",
+    "agents": {
+      "claude_aggressive": {
+        "value": 10123.74,
+        "day_ret": -0.000384,
+        "cum_ret": 0.012374,
+        "cash_pct": 52.4,
+        "n_positions": 5,
+        "positions": [
+          "CELH",
+          "ERAS",
+          "IMVT",
+          "PENN",
+          "U"
+        ],
+        "max_drawdown": 0.017454,
+        "fills_today": [],
+        "pending_next_open": []
+      },
+      "random_control": {
+        "value": 11029.57,
+        "day_ret": 0.031924,
+        "cum_ret": 0.102957,
+        "cash_pct": 52.0,
+        "n_positions": 4,
+        "positions": [
+          "CPRI",
+          "GTLB",
+          "HPQ",
+          "RIOT"
+        ],
+        "max_drawdown": 0.011317,
+        "fills_today": [
+          {
+            "action": "SELL",
+            "ticker": "CHPT",
+            "shares": 101.5859,
+            "price": 12.9108,
+            "trigger": "TAKE_PROFIT"
+          },
+          {
+            "action": "BUY",
+            "ticker": "RIOT",
+            "shares": 66.6537,
+            "price": 19.5595,
+            "trigger": "AGENT"
+          }
+        ],
+        "pending_next_open": [
+          {
+            "action": "SELL",
+            "ticker": "HPQ",
+            "allocation_pct": 100
+          },
+          {
+            "action": "BUY",
+            "ticker": "CLSK",
+            "allocation_pct": 9.57
+          },
+          {
+            "action": "BUY",
+            "ticker": "NU",
+            "allocation_pct": 11.72
+          }
+        ]
+      }
+    },
+    "spy": {
+      "value": 9673.04,
+      "cum_ret": -0.032696
+    }
   }
 ]

@@ -1,7 +1,7 @@
 [
   {
-    "date": "2026-12-03",
-    "cash": 5729.19,
+    "date": "2026-12-04",
+    "cash": 5737.03,
     "positions": {
       "HPQ": {
         "ticker": "HPQ",
@@ -10,9 +10,9 @@
         "entry_date": "2026-11-25",
         "stop_loss_price": 27.9713,
         "take_profit_price": 38.1046,
-        "current_price": 31.540000915527344,
-        "unrealized_pnl": 74.15860904191953,
-        "unrealized_pnl_pct": 0.0520347203311322
+        "current_price": 31.5,
+        "unrealized_pnl": 72.25706383999999,
+        "unrealized_pnl_pct": 0.05070046697798531
       },
       "GTLB": {
         "ticker": "GTLB",
@@ -21,9 +21,9 @@
         "entry_date": "2026-11-25",
         "stop_loss_price": 39.7117,
         "take_profit_price": null,
-        "current_price": 54.13999938964844,
-        "unrealized_pnl": 350.8150945537757,
-        "unrealized_pnl_pct": 0.24335433278556926
+        "current_price": 53.540000915527344,
+        "unrealized_pnl": 330.9511268705863,
+        "unrealized_pnl_pct": 0.22957504370405094
       },
       "CPRI": {
         "ticker": "CPRI",
@@ -32,100 +32,48 @@
         "entry_date": "2026-12-03",
         "stop_loss_price": 16.9049,
         "take_profit_price": null,
-        "current_price": 18.010000228881836,
-        "unrealized_pnl": 17.199560401824968,
-        "unrealized_pnl_pct": 0.021693266745435275
+        "current_price": 17.360000610351562,
+        "unrealized_pnl": -12.036059390466672,
+        "unrealized_pnl_pct": -0.015180704670428109
       },
-      "CHPT": {
-        "ticker": "CHPT",
-        "shares": 101.585872,
-        "entry_price": 8.7087,
-        "entry_date": "2026-12-03",
-        "stop_loss_price": 7.864,
-        "take_profit_price": 12.9237,
-        "current_price": 8.4399995803833,
-        "unrealized_pnl": -27.296166433528327,
-        "unrealized_pnl_pct": -0.030854251451617295
+      "RIOT": {
+        "ticker": "RIOT",
+        "shares": 66.653736,
+        "entry_price": 19.5595,
+        "entry_date": "2026-12-04",
+        "stop_loss_price": 18.7576,
+        "take_profit_price": 22.6695,
+        "current_price": 18.6299991607666,
+        "unrealized_pnl": -61.95470355004137,
+        "unrealized_pnl_pct": -0.04752170757091942
       }
     },
-    "portfolio_value": 10688.35,
-    "daily_return": -0.010754,
-    "cumulative_return": 0.068835,
+    "portfolio_value": 11029.57,
+    "daily_return": 0.031924,
+    "cumulative_return": 0.102957,
     "transactions_today": [
       {
-        "date": "2026-12-03",
+        "date": "2026-12-04",
         "action": "SELL",
-        "ticker": "ASAN",
-        "shares": 97.269059,
-        "price": 8.7912,
-        "total": 855.11,
-        "stop_loss": null,
-        "take_profit": null,
-        "reason": "STOP-LOSS triggered (low=$8.51 \u2264 stop=$8.88)",
-        "trigger": "STOP_LOSS",
-        "order_type": "MARKET"
-      },
-      {
-        "date": "2026-12-03",
-        "action": "SELL",
-        "ticker": "CELH",
-        "shares": 35.162206,
-        "price": 30.1898,
-        "total": 1061.54,
-        "stop_loss": null,
-        "take_profit": null,
-        "reason": "Random control sell decision.",
-        "trigger": "AGENT",
-        "order_type": "MARKET"
-      },
-      {
-        "date": "2026-12-03",
-        "action": "SELL",
-        "ticker": "NTLA",
-        "shares": 50.15796,
-        "price": 11.3686,
-        "total": 570.23,
-        "stop_loss": null,
-        "take_profit": null,
-        "reason": "Random control sell decision.",
-        "trigger": "AGENT",
-        "order_type": "MARKET"
-      },
-      {
-        "date": "2026-12-03",
-        "action": "SELL",
-        "ticker": "RUN",
-        "shares": 105.683492,
-        "price": 7.2128,
-        "total": 762.27,
-        "stop_loss": null,
-        "take_profit": null,
-        "reason": "Random control sell decision.",
-        "trigger": "AGENT",
-        "order_type": "MARKET"
-      },
-      {
-        "date": "2026-12-03",
-        "action": "BUY",
-        "ticker": "CPRI",
-        "shares": 44.977903,
-        "price": 17.6276,
-        "total": 792.85,
-        "stop_loss": 16.9049,
-        "take_profit": null,
-        "reason": "Randomly selected from liquid universe.",
-        "trigger": "AGENT",
-        "order_type": "MARKET"
-      },
-      {
-        "date": "2026-12-03",
-        "action": "BUY",
         "ticker": "CHPT",
         "shares": 101.585872,
-        "price": 8.7087,
-        "total": 884.68,
-        "stop_loss": 7.864,
-        "take_profit": 12.9237,
+        "price": 12.9108,
+        "total": 1311.55,
+        "stop_loss": null,
+        "take_profit": null,
+        "reason": "TAKE-PROFIT triggered (high=$13.03 \u2265 tp=$12.92)",
+        "trigger": "TAKE_PROFIT",
+        "order_type": "MARKET"
+      },
+      {
+        "date": "2026-12-04",
+        "action": "BUY",
+        "ticker": "RIOT",
+        "shares": 66.653736,
+        "price": 19.5595,
+        "total": 1303.71,
+        "stop_loss": 18.7576,
+        "take_profit": 22.6695,
         "reason": "Randomly selected from liquid universe.",
         "trigger": "AGENT",
         "order_type": "MARKET"

@@ -1,7 +1,7 @@
 {
   "agent_id": "spy_buy_hold",
   "starting_capital": 10000.0,
-  "cash": 9821.71,
+  "cash": 9673.04,
   "positions": {},
   "max_drawdown": 0.09212829552772751,
   "daily_returns": [
@@ -21,6 +21,7 @@
     0.006316,
     0.008364,
     -0.000257,
-    0.000555
+    0.000433,
+    -0.015017
   ]
 }

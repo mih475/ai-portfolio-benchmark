@@ -4,7 +4,7 @@
   "starting_capital": 10000.0,
   "peak_value": 10127.63,
   "max_drawdown": 0.017454,
-  "last_value": 10127.63,
+  "last_value": 10123.74,
   "positions": {
     "PENN": {
       "ticker": "PENN",
@@ -13,9 +13,9 @@
       "entry_date": "2026-11-24",
       "stop_loss_price": 16.9817,
       "take_profit_price": 23.073,
-      "current_price": 18.43000030517578,
-      "unrealized_pnl": -1.5177390467684877,
-      "unrealized_pnl_pct": -0.0015385783612999922
+      "current_price": 18.579999923706055,
+      "unrealized_pnl": 6.498554066692053,
+      "unrealized_pnl_pct": 0.006587782457095613
     },
     "U": {
       "ticker": "U",
@@ -24,9 +24,9 @@
       "entry_date": "2026-11-25",
       "stop_loss_price": 43.1451,
       "take_profit_price": 58.621,
-      "current_price": 50.52000045776367,
-      "unrealized_pnl": 75.94899176197437,
-      "unrealized_pnl_pct": 0.07725901250754151
+      "current_price": 50.02000045776367,
+      "unrealized_pnl": 65.46806576197436,
+      "unrealized_pnl_pct": 0.06659730424599702
     },
     "IMVT": {
       "ticker": "IMVT",
@@ -35,9 +35,9 @@
       "entry_date": "2026-11-25",
       "stop_loss_price": 31.7748,
       "take_profit_price": 45.8969,
-      "current_price": 39.040000915527344,
-      "unrealized_pnl": 83.18316528778259,
-      "unrealized_pnl_pct": 0.10578301035616015
+      "current_price": 37.709999084472656,
+      "unrealized_pnl": 53.5599733246173,
+      "unrealized_pnl_pct": 0.06811156071390566
     },
     "ERAS": {
       "ticker": "ERAS",
@@ -46,9 +46,9 @@
       "entry_date": "2026-12-03",
       "stop_loss_price": 16.5586,
       "take_profit_price": 23.9179,
-      "current_price": 18.709999084472656,
-      "unrealized_pnl": 17.01287938227236,
-      "unrealized_pnl_pct": 0.016936205565302283
+      "current_price": 19.100000381469727,
+      "unrealized_pnl": 38.30641121651995,
+      "unrealized_pnl_pct": 0.0381337714947891
     },
     "CELH": {
       "ticker": "CELH",
@@ -57,9 +57,9 @@
       "entry_date": "2026-12-03",
       "stop_loss_price": 27.2252,
       "take_profit_price": 37.8128,
-      "current_price": 33.58000183105469,
-      "unrealized_pnl": 88.45011208342794,
-      "unrealized_pnl_pct": 0.11007536581757106
+      "current_price": 33.84000015258789,
+      "unrealized_pnl": 95.356493258019,
+      "unrealized_pnl_pct": 0.1186702948274025
     }
   },
   "pending_orders": [],
@@ -78,6 +78,7 @@
     0.006608,
     0.011235,
     0.002143,
-    0.008509
+    0.008509,
+    -0.000384
   ]
 }
