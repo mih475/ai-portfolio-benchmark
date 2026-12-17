@@ -1,6 +1,6 @@
 [
   {
-    "date": "2026-12-15",
+    "date": "2026-12-16",
     "cash": 5300.63,
     "positions": {
       "PENN": {
@@ -60,7 +60,7 @@
       }
     },
     "portfolio_value": 9990.94,
-    "daily_return": -0.013117,
+    "daily_return": 0.0,
     "cumulative_return": -0.000906,
     "transactions_today": []
   }

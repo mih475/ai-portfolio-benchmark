@@ -1,113 +1,12 @@
 {
   "agent_id": "random_control",
-  "cash": 6613.73,
+  "cash": NaN,
   "starting_capital": 10000.0,
   "peak_value": 11029.57,
   "max_drawdown": 0.054651,
-  "last_value": 10426.79,
-  "positions": {
-    "GTLB": {
-      "ticker": "GTLB",
-      "shares": 33.106697,
-      "entry_price": 43.5435,
-      "entry_date": "2026-11-25",
-      "stop_loss_price": 39.7117,
-      "take_profit_price": null,
-      "current_price": 46.529998779296875,
-      "unrealized_pnl": 98.87311017705144,
-      "unrealized_pnl_pct": 0.0685865577938584
-    },
-    "CLSK": {
-      "ticker": "CLSK",
-      "shares": 237.943464,
-      "entry_price": 4.1842,
-      "entry_date": "2026-12-15",
-      "stop_loss_price": 3.8955,
-      "take_profit_price": 5.3014,
-      "current_price": 4.364999771118164,
-      "unrealized_pnl": 43.02012383026318,
-      "unrealized_pnl_pct": 0.04321011689645915
-    },
-    "NU": {
-      "ticker": "NU",
-      "shares": 97.202191,
-      "entry_price": 12.5425,
-      "entry_date": "2026-12-15",
-      "stop_loss_price": 11.0123,
-      "take_profit_price": 17.1456,
-      "current_price": 12.694999694824219,
-      "unrealized_pnl": 14.82330446374538,
-      "unrealized_pnl_pct": 0.012158636222780014
-    }
-  },
-  "pending_orders": [
-    {
-      "action": "SELL",
-      "ticker": "GTLB",
-      "allocation_pct": 100,
-      "order_type": "MARKET",
-      "limit_price": null,
-      "stop_loss_pct": 10,
-      "take_profit_pct": null,
-      "reason": "Random control sell decision.",
-      "submitted_date": "2026-12-15"
-    },
-    {
-      "action": "SELL",
-      "ticker": "CLSK",
-      "allocation_pct": 100,
-      "order_type": "MARKET",
-      "limit_price": null,
-      "stop_loss_pct": 10,
-      "take_profit_pct": null,
-      "reason": "Random control sell decision.",
-      "submitted_date": "2026-12-15"
-    },
-    {
-      "action": "SELL",
-      "ticker": "NU",
-      "allocation_pct": 100,
-      "order_type": "MARKET",
-      "limit_price": null,
-      "stop_loss_pct": 10,
-      "take_profit_pct": null,
-      "reason": "Random control sell decision.",
-      "submitted_date": "2026-12-15"
-    },
-    {
-      "action": "BUY",
-      "ticker": "IONQ",
-      "allocation_pct": 10.0,
-      "order_type": "MARKET",
-      "limit_price": null,
-      "stop_loss_pct": 6.8,
-      "take_profit_pct": 14.1,
-      "reason": "Randomly selected from liquid universe.",
-      "submitted_date": "2026-12-15"
-    },
-    {
-      "action": "BUY",
-      "ticker": "HPQ",
-      "allocation_pct": 5.75,
-      "order_type": "MARKET",
-      "limit_price": null,
-      "stop_loss_pct": 9.1,
-      "take_profit_pct": null,
-      "reason": "Randomly selected from liquid universe.",
-      "submitted_date": "2026-12-15"
-    },
-    {
-      "action": "BUY",
-      "ticker": "ERAS",
-      "allocation_pct": 6.65,
-      "order_type": "MARKET",
-      "limit_price": null,
-      "stop_loss_pct": 10.0,
-      "take_profit_pct": null,
-      "reason": "Randomly selected from liquid universe.",
-      "submitted_date": "2026-12-15"
-    }
-  ],
+  "last_value": NaN,
+  "positions": {},
+  "pending_orders": [],
   "daily_returns": [
     0.0,
     0.0,
@@ -119,6 +18,7 @@
     0.046509,
     -0.010754,
     0.031924,
-    -0.054651
+    -0.054651,
+    NaN
   ]
 }
