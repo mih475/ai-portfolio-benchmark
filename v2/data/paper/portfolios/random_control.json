@@ -1,24 +1,25 @@
 {
   "agent_id": "random_control",
-  "cash": NaN,
+  "cash": 10000.0,
   "starting_capital": 10000.0,
-  "peak_value": 11029.57,
-  "max_drawdown": 0.054651,
-  "last_value": NaN,
+  "peak_value": 10000.0,
+  "max_drawdown": 0.0,
+  "last_value": 10000.0,
   "positions": {},
-  "pending_orders": [],
+  "pending_orders": [
+    {
+      "action": "BUY",
+      "ticker": "SOFI",
+      "allocation_pct": 13.9,
+      "order_type": "MARKET",
+      "limit_price": null,
+      "stop_loss_pct": 8.4,
+      "take_profit_pct": 36.6,
+      "reason": "Randomly selected from liquid universe.",
+      "submitted_date": "2026-12-17"
+    }
+  ],
   "daily_returns": [
-    0.0,
-    0.0,
-    0.0,
-    -0.011317,
-    0.013201,
-    0.013574,
-    0.016846,
-    0.046509,
-    -0.010754,
-    0.031924,
-    -0.054651,
-    NaN
+    0.0
   ]
 }

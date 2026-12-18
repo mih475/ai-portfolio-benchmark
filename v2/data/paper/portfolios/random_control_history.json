@@ -1,51 +1,11 @@
 [
   {
-    "date": "2026-12-16",
-    "cash": NaN,
+    "date": "2026-12-17",
+    "cash": 10000.0,
     "positions": {},
-    "portfolio_value": NaN,
-    "daily_return": NaN,
-    "cumulative_return": NaN,
-    "transactions_today": [
-      {
-        "date": "2026-12-16",
-        "action": "SELL",
-        "ticker": "GTLB",
-        "shares": 33.106697,
-        "price": NaN,
-        "total": NaN,
-        "stop_loss": null,
-        "take_profit": null,
-        "reason": "Random control sell decision.",
-        "trigger": "AGENT",
-        "order_type": "MARKET"
-      },
-      {
-        "date": "2026-12-16",
-        "action": "SELL",
-        "ticker": "CLSK",
-        "shares": 237.943464,
-        "price": NaN,
-        "total": NaN,
-        "stop_loss": null,
-        "take_profit": null,
-        "reason": "Random control sell decision.",
-        "trigger": "AGENT",
-        "order_type": "MARKET"
-      },
-      {
-        "date": "2026-12-16",
-        "action": "SELL",
-        "ticker": "NU",
-        "shares": 97.202191,
-        "price": NaN,
-        "total": NaN,
-        "stop_loss": null,
-        "take_profit": null,
-        "reason": "Random control sell decision.",
-        "trigger": "AGENT",
-        "order_type": "MARKET"
-      }
-    ]
+    "portfolio_value": 10000.0,
+    "daily_return": 0.0,
+    "cumulative_return": 0.0,
+    "transactions_today": []
   }
 ]
