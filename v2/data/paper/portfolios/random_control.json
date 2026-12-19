@@ -9,17 +9,18 @@
   "pending_orders": [
     {
       "action": "BUY",
-      "ticker": "SOFI",
-      "allocation_pct": 13.9,
+      "ticker": "PTON",
+      "allocation_pct": 5.59,
       "order_type": "MARKET",
       "limit_price": null,
-      "stop_loss_pct": 8.4,
-      "take_profit_pct": 36.6,
+      "stop_loss_pct": 11.2,
+      "take_profit_pct": null,
       "reason": "Randomly selected from liquid universe.",
-      "submitted_date": "2026-12-17"
+      "submitted_date": "2026-12-18"
     }
   ],
   "daily_returns": [
+    0.0,
     0.0
   ]
 }

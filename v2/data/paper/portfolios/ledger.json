@@ -1313,5 +1313,48 @@
       "value": 9248.83,
       "cum_ret": -0.075117
     }
+  },
+  {
+    "date": "2026-12-18",
+    "agents": {
+      "claude_aggressive": {
+        "value": 9990.94,
+        "day_ret": 0.0,
+        "cum_ret": -0.000906,
+        "cash_pct": 53.1,
+        "n_positions": 5,
+        "positions": [
+          "CELH",
+          "ERAS",
+          "IMVT",
+          "PENN",
+          "U"
+        ],
+        "max_drawdown": 0.017454,
+        "fills_today": [],
+        "pending_next_open": []
+      },
+      "random_control": {
+        "value": 10000.0,
+        "day_ret": 0.0,
+        "cum_ret": 0.0,
+        "cash_pct": 100.0,
+        "n_positions": 0,
+        "positions": [],
+        "max_drawdown": 0.0,
+        "fills_today": [],
+        "pending_next_open": [
+          {
+            "action": "BUY",
+            "ticker": "PTON",
+            "allocation_pct": 5.59
+          }
+        ]
+      }
+    },
+    "spy": {
+      "value": 9554.27,
+      "cum_ret": -0.044573
+    }
   }
 ]
