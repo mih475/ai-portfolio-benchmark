@@ -1,6 +1,6 @@
 [
   {
-    "date": "2026-12-18",
+    "date": "2026-12-21",
     "cash": 5300.63,
     "positions": {
       "PENN": {
@@ -10,9 +10,9 @@
         "entry_date": "2026-11-24",
         "stop_loss_price": 16.9817,
         "take_profit_price": 23.073,
-        "current_price": 18.809999465942383,
-        "unrealized_pnl": 18.790210302844702,
-        "unrealized_pnl_pct": 0.01904820926745448
+        "current_price": 18.389999389648438,
+        "unrealized_pnl": -3.65547157446319,
+        "unrealized_pnl_pct": -0.003705663023423673
       },
       "U": {
         "ticker": "U",
@@ -21,9 +21,9 @@
         "entry_date": "2026-11-25",
         "stop_loss_price": 43.1451,
         "take_profit_price": 58.621,
-        "current_price": 47.95000076293945,
-        "unrealized_pnl": 22.077038519023922,
-        "unrealized_pnl_pct": 0.022457838550593093
+        "current_price": 54.130001068115234,
+        "unrealized_pnl": 151.6212902760735,
+        "unrealized_pnl_pct": 0.1542365591706734
       },
       "IMVT": {
         "ticker": "IMVT",
@@ -32,9 +32,9 @@
         "entry_date": "2026-11-25",
         "stop_loss_price": 31.7748,
         "take_profit_price": 45.8969,
-        "current_price": 35.2400016784668,
-        "unrealized_pnl": -1.454392519231881,
-        "unrealized_pnl_pct": -0.0018495331163651263
+        "current_price": 35.08000183105469,
+        "unrealized_pnl": -5.018076480634774,
+        "unrealized_pnl_pct": -0.00638142627156022
       },
       "ERAS": {
         "ticker": "ERAS",
@@ -43,9 +43,9 @@
         "entry_date": "2026-12-03",
         "stop_loss_price": 16.5586,
         "take_profit_price": 23.9179,
-        "current_price": 17.790000915527344,
-        "unrealized_pnl": -33.217749204672224,
-        "unrealized_pnl_pct": -0.033068043116393546
+        "current_price": 18.950000762939453,
+        "unrealized_pnl": 30.11663934423983,
+        "unrealized_pnl_pct": 0.02998090936926333
       },
       "CELH": {
         "ticker": "CELH",
@@ -54,14 +54,14 @@
         "entry_date": "2026-12-03",
         "stop_loss_price": 27.2252,
         "take_profit_price": 37.8128,
-        "current_price": 34.775001525878906,
-        "unrealized_pnl": 120.19309929698994,
-        "unrealized_pnl_pct": 0.14957922677796864
+        "current_price": 34.060001373291016,
+        "unrealized_pnl": 101.20042440377095,
+        "unrealized_pnl_pct": 0.12594301436985594
       }
     },
-    "portfolio_value": 9990.94,
-    "daily_return": 0.0,
-    "cumulative_return": -0.000906,
+    "portfolio_value": 10138.82,
+    "daily_return": 0.014801,
+    "cumulative_return": 0.013882,
     "transactions_today": []
   }
 ]

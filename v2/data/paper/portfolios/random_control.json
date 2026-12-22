@@ -1,26 +1,61 @@
 {
   "agent_id": "random_control",
-  "cash": 10000.0,
+  "cash": 9441.0,
   "starting_capital": 10000.0,
-  "peak_value": 10000.0,
+  "peak_value": 10007.08,
   "max_drawdown": 0.0,
-  "last_value": 10000.0,
-  "positions": {},
+  "last_value": 10007.08,
+  "positions": {
+    "PTON": {
+      "ticker": "PTON",
+      "shares": 95.460911,
+      "entry_price": 5.8558,
+      "entry_date": "2026-12-21",
+      "stop_loss_price": 5.2,
+      "take_profit_price": null,
+      "current_price": 5.929999828338623,
+      "unrealized_pnl": 7.08318320924854,
+      "unrealized_pnl_pct": 0.012671168472048688
+    }
+  },
   "pending_orders": [
     {
       "action": "BUY",
-      "ticker": "PTON",
-      "allocation_pct": 5.59,
+      "ticker": "LCID",
+      "allocation_pct": 14.94,
       "order_type": "MARKET",
       "limit_price": null,
-      "stop_loss_pct": 11.2,
+      "stop_loss_pct": 14.3,
+      "take_profit_pct": 21.8,
+      "reason": "Randomly selected from liquid universe.",
+      "submitted_date": "2026-12-21"
+    },
+    {
+      "action": "BUY",
+      "ticker": "RGTI",
+      "allocation_pct": 13.96,
+      "order_type": "MARKET",
+      "limit_price": null,
+      "stop_loss_pct": 4.5,
       "take_profit_pct": null,
       "reason": "Randomly selected from liquid universe.",
-      "submitted_date": "2026-12-18"
+      "submitted_date": "2026-12-21"
+    },
+    {
+      "action": "BUY",
+      "ticker": "SNAP",
+      "allocation_pct": 13.03,
+      "order_type": "MARKET",
+      "limit_price": null,
+      "stop_loss_pct": 10.2,
+      "take_profit_pct": null,
+      "reason": "Randomly selected from liquid universe.",
+      "submitted_date": "2026-12-21"
     }
   ],
   "daily_returns": [
     0.0,
-    0.0
+    0.0,
+    0.000708
   ]
 }
