@@ -1419,5 +1419,50 @@
       "value": 9749.89,
       "cum_ret": -0.025011
     }
+  },
+  {
+    "date": "2026-12-22",
+    "agents": {
+      "claude_aggressive": {
+        "value": 10138.82,
+        "day_ret": -0.0,
+        "cum_ret": 0.013882,
+        "cash_pct": 52.3,
+        "n_positions": 5,
+        "positions": [
+          "CELH",
+          "ERAS",
+          "IMVT",
+          "PENN",
+          "U"
+        ],
+        "max_drawdown": 0.017454,
+        "fills_today": [],
+        "pending_next_open": []
+      },
+      "random_control": {
+        "value": 10007.08,
+        "day_ret": 0.0,
+        "cum_ret": 0.000708,
+        "cash_pct": 94.3,
+        "n_positions": 1,
+        "positions": [
+          "PTON"
+        ],
+        "max_drawdown": 0.0,
+        "fills_today": [],
+        "pending_next_open": [
+          {
+            "action": "BUY",
+            "ticker": "PLUG",
+            "allocation_pct": 5.31
+          }
+        ]
+      }
+    },
+    "spy": {
+      "value": 9749.89,
+      "cum_ret": -0.025011
+    }
   }
 ]

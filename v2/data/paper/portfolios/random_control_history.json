@@ -1,6 +1,6 @@
 [
   {
-    "date": "2026-12-21",
+    "date": "2026-12-22",
     "cash": 9441.0,
     "positions": {
       "PTON": {
@@ -16,22 +16,8 @@
       }
     },
     "portfolio_value": 10007.08,
-    "daily_return": 0.000708,
+    "daily_return": 0.0,
     "cumulative_return": 0.000708,
-    "transactions_today": [
-      {
-        "date": "2026-12-21",
-        "action": "BUY",
-        "ticker": "PTON",
-        "shares": 95.460911,
-        "price": 5.8558,
-        "total": 559.0,
-        "stop_loss": 5.2,
-        "take_profit": null,
-        "reason": "Randomly selected from liquid universe.",
-        "trigger": "AGENT",
-        "order_type": "MARKET"
-      }
-    ]
+    "transactions_today": []
   }
 ]

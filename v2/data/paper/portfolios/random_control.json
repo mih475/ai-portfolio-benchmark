@@ -21,41 +21,20 @@
   "pending_orders": [
     {
       "action": "BUY",
-      "ticker": "LCID",
-      "allocation_pct": 14.94,
+      "ticker": "PLUG",
+      "allocation_pct": 5.31,
       "order_type": "MARKET",
       "limit_price": null,
-      "stop_loss_pct": 14.3,
-      "take_profit_pct": 21.8,
-      "reason": "Randomly selected from liquid universe.",
-      "submitted_date": "2026-12-21"
-    },
-    {
-      "action": "BUY",
-      "ticker": "RGTI",
-      "allocation_pct": 13.96,
-      "order_type": "MARKET",
-      "limit_price": null,
-      "stop_loss_pct": 4.5,
+      "stop_loss_pct": 12.6,
       "take_profit_pct": null,
       "reason": "Randomly selected from liquid universe.",
-      "submitted_date": "2026-12-21"
-    },
-    {
-      "action": "BUY",
-      "ticker": "SNAP",
-      "allocation_pct": 13.03,
-      "order_type": "MARKET",
-      "limit_price": null,
-      "stop_loss_pct": 10.2,
-      "take_profit_pct": null,
-      "reason": "Randomly selected from liquid universe.",
-      "submitted_date": "2026-12-21"
+      "submitted_date": "2026-12-22"
     }
   ],
   "daily_returns": [
     0.0,
     0.0,
-    0.000708
+    0.000708,
+    0.0
   ]
 }
