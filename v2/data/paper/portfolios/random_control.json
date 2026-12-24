@@ -21,20 +21,21 @@
   "pending_orders": [
     {
       "action": "BUY",
-      "ticker": "PLUG",
-      "allocation_pct": 5.31,
+      "ticker": "RIOT",
+      "allocation_pct": 13.8,
       "order_type": "MARKET",
       "limit_price": null,
-      "stop_loss_pct": 12.6,
+      "stop_loss_pct": 6.2,
       "take_profit_pct": null,
       "reason": "Randomly selected from liquid universe.",
-      "submitted_date": "2026-12-22"
+      "submitted_date": "2026-12-23"
     }
   ],
   "daily_returns": [
     0.0,
     0.0,
     0.000708,
+    0.0,
     0.0
   ]
 }
