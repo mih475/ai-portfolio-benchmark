@@ -1,6 +1,6 @@
 [
   {
-    "date": "2026-12-24",
+    "date": "2026-12-28",
     "cash": 9441.0,
     "positions": {
       "PTON": {
@@ -10,14 +10,14 @@
         "entry_date": "2026-12-21",
         "stop_loss_price": 5.2,
         "take_profit_price": null,
-        "current_price": 5.929999828338623,
-        "unrealized_pnl": 7.08318320924854,
-        "unrealized_pnl_pct": 0.012671168472048688
+        "current_price": 5.800000190734863,
+        "unrealized_pnl": -5.3267006260762235,
+        "unrealized_pnl_pct": -0.009528981397099809
       }
     },
-    "portfolio_value": 10007.08,
-    "daily_return": 0.0,
-    "cumulative_return": 0.000708,
+    "portfolio_value": 9994.67,
+    "daily_return": -0.00124,
+    "cumulative_return": -0.000533,
     "transactions_today": []
   }
 ]
