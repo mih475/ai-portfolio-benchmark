@@ -1,58 +1,12 @@
 {
   "agent_id": "random_control",
-  "cash": 9441.0,
+  "cash": NaN,
   "starting_capital": 10000.0,
   "peak_value": 10007.08,
   "max_drawdown": 0.00124,
-  "last_value": 9994.67,
-  "positions": {
-    "PTON": {
-      "ticker": "PTON",
-      "shares": 95.460911,
-      "entry_price": 5.8558,
-      "entry_date": "2026-12-21",
-      "stop_loss_price": 5.2,
-      "take_profit_price": null,
-      "current_price": 5.800000190734863,
-      "unrealized_pnl": -5.3267006260762235,
-      "unrealized_pnl_pct": -0.009528981397099809
-    }
-  },
-  "pending_orders": [
-    {
-      "action": "SELL",
-      "ticker": "PTON",
-      "allocation_pct": 100,
-      "order_type": "MARKET",
-      "limit_price": null,
-      "stop_loss_pct": 10,
-      "take_profit_pct": null,
-      "reason": "Random control sell decision.",
-      "submitted_date": "2026-12-28"
-    },
-    {
-      "action": "BUY",
-      "ticker": "PENN",
-      "allocation_pct": 14.36,
-      "order_type": "MARKET",
-      "limit_price": null,
-      "stop_loss_pct": 6.1,
-      "take_profit_pct": null,
-      "reason": "Randomly selected from liquid universe.",
-      "submitted_date": "2026-12-28"
-    },
-    {
-      "action": "BUY",
-      "ticker": "BEAM",
-      "allocation_pct": 14.05,
-      "order_type": "MARKET",
-      "limit_price": null,
-      "stop_loss_pct": 13.0,
-      "take_profit_pct": null,
-      "reason": "Randomly selected from liquid universe.",
-      "submitted_date": "2026-12-28"
-    }
-  ],
+  "last_value": NaN,
+  "positions": {},
+  "pending_orders": [],
   "daily_returns": [
     0.0,
     0.0,
@@ -60,6 +14,7 @@
     0.0,
     0.0,
     0.0,
-    -0.00124
+    -0.00124,
+    NaN
   ]
 }
