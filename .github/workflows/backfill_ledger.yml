@@ -1,0 +1,76 @@
+name: Backfill Ledger (revalue from real closes)
+
+# One-shot maintenance job: recompute the live paper-trade ledger's daily
+# valuations from real daily closes, fixing the stale/NaN rows the pre-685f029
+# live-mark bug left behind (frozen portfolio value, one `nan` row).
+#
+# Valuation only: it keeps the trades that actually executed, and merely
+# corrects what the portfolio was worth each day. It needs Yahoo data, so it
+# runs here on the runner (the agent's cloud container cannot reach Yahoo). It
+# backs up the original to ledger_raw_backup.json before writing. Run it from
+# the Actions tab (workflow_dispatch); --dry-run first if you want a preview.
+
+on:
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Preview deltas without writing (true/false)"
+        required: false
+        default: "false"
+
+concurrency:
+  group: paper-trade        # share the paper-trade lock so it can't race a daily run
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  backfill:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      PYTHONPATH: ${{ github.workspace }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+          cache: 'pip'
+      - name: Install Dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r v2/requirements.txt
+
+      - name: Recompute ledger from real closes
+        run: |
+          DRY=""
+          if [ "${{ github.event.inputs.dry_run }}" = "true" ]; then
+            DRY="--dry-run"
+          fi
+          python3 v2/backfill_ledger.py --dir v2/data/paper/portfolios $DRY
+
+      - name: Commit corrected ledger
+        if: ${{ github.event.inputs.dry_run != 'true' }}
+        run: |
+          git config user.name  "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add v2/data/paper || true
+          if git diff --cached --quiet; then
+            echo "No ledger changes to commit."
+          else
+            git commit -m "Backfill: revalue paper ledger from real closes [skip ci]"
+            git pull --rebase --autostash origin ${{ github.ref_name }} || true
+            git push origin HEAD:${{ github.ref_name }}
+          fi
+
+      - name: Upload corrected ledger artifact
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: backfilled-ledger
+          path: |
+            v2/data/paper/portfolios/ledger.md
+            v2/data/paper/portfolios/ledger.json
+            v2/data/paper/portfolios/ledger_raw_backup.json
+          if-no-files-found: warn

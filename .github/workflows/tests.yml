@@ -71,5 +71,8 @@ jobs:
       - name: Run live-mark price + is_live test
         run: python3 v2/tests/test_live_mark.py
 
+      - name: Run ledger backfill revaluation test
+        run: python3 v2/tests/test_backfill.py
+
       - name: Verify ChatGPT-v2 strict historical trade compliance (offline)
         run: python3 v2/tests/test_historical_compliance.py
