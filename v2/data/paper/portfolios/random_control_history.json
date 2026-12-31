@@ -1,25 +1,11 @@
 [
   {
-    "date": "2026-12-29",
-    "cash": NaN,
+    "date": "2026-12-30",
+    "cash": 10000.0,
     "positions": {},
-    "portfolio_value": NaN,
-    "daily_return": NaN,
-    "cumulative_return": NaN,
-    "transactions_today": [
-      {
-        "date": "2026-12-29",
-        "action": "SELL",
-        "ticker": "PTON",
-        "shares": 95.460911,
-        "price": NaN,
-        "total": NaN,
-        "stop_loss": null,
-        "take_profit": null,
-        "reason": "Random control sell decision.",
-        "trigger": "AGENT",
-        "order_type": "MARKET"
-      }
-    ]
+    "portfolio_value": 10000.0,
+    "daily_return": 0.0,
+    "cumulative_return": 0.0,
+    "transactions_today": []
   }
 ]

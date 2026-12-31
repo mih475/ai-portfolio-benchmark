@@ -1654,5 +1654,53 @@
       "value": 9844.53,
       "cum_ret": -0.015547
     }
+  },
+  {
+    "date": "2026-12-30",
+    "agents": {
+      "claude_aggressive": {
+        "value": 10092.81,
+        "day_ret": 0.0,
+        "cum_ret": 0.009281,
+        "cash_pct": 52.5,
+        "n_positions": 5,
+        "positions": [
+          "CELH",
+          "ERAS",
+          "IMVT",
+          "PENN",
+          "U"
+        ],
+        "max_drawdown": 0.017454,
+        "fills_today": [],
+        "pending_next_open": []
+      },
+      "random_control": {
+        "value": 10000.0,
+        "day_ret": 0.0,
+        "cum_ret": 0.0,
+        "cash_pct": 100.0,
+        "n_positions": 0,
+        "positions": [],
+        "max_drawdown": 0.0,
+        "fills_today": [],
+        "pending_next_open": [
+          {
+            "action": "BUY",
+            "ticker": "RIOT",
+            "allocation_pct": 5.63
+          },
+          {
+            "action": "BUY",
+            "ticker": "CHPT",
+            "allocation_pct": 7.8
+          }
+        ]
+      }
+    },
+    "spy": {
+      "value": 9813.74,
+      "cum_ret": -0.018626
+    }
   }
 ]
