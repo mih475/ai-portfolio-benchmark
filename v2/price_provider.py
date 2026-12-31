@@ -111,12 +111,31 @@ def _download_with_retry(download, tickers, kwargs, retries=_RETRIES, sleep=None
     return last
 
 
+def _market_today() -> date:
+    """Today's date on the US market clock (America/New_York), not UTC.
+
+    The daily paper-trade cron commits after 00:00 UTC (evening US Eastern), so a
+    UTC `date.today()` already reads as tomorrow. Comparing an Eastern `as_of`
+    against that UTC date made the just-closed session look like a *past* date,
+    which misrouted the live mark to the historical (end-exclusive, cached) path.
+    Anchoring to Eastern keeps the current trading day on the live path. Falls
+    back to UTC if tz data is unavailable.
+    """
+    try:
+        from datetime import datetime
+        from zoneinfo import ZoneInfo
+        return datetime.now(ZoneInfo("America/New_York")).date()
+    except Exception:
+        return date.today()
+
+
 def is_live(as_of) -> bool:
     """True when we should use the live 'latest bar' path.
 
-    None, today, or a future date => live. A past date => historical replay.
+    None, today (US market clock), or a future date => live. A past date =>
+    historical replay.
     """
-    return as_of is None or as_of >= date.today()
+    return as_of is None or as_of >= _market_today()
 
 
 _YF_TZ_CACHE_CONFIGURED = False
@@ -216,13 +235,24 @@ def day_ohlc(tickers, as_of=None, _downloader=None) -> dict:
                         continue
                     row = candidates.iloc[-1]
                 else:
-                    row = series.iloc[-1]
+                    # Live/paper: take the most recent bar with a finite Close.
+                    # yfinance can return a partial/unsettled last row (NaN close)
+                    # for the just-closed session; a blind iloc[-1] would then
+                    # mark the position NaN and freeze its value when the
+                    # downstream guard carries the last good price forward.
+                    valid = series[series["Close"].notna()]
+                    if valid.empty:
+                        logger.warning("No finite-close bar for %s as of %s", tkr, as_of)
+                        continue
+                    row = valid.iloc[-1]
                 bar = {field: float(row[column]) for field, column in (
                     ("open", "Open"), ("high", "High"),
                     ("low", "Low"), ("close", "Close"))}
-                if historical and (not all(math.isfinite(x) and x > 0 for x in bar.values())
-                                   or bar["low"] > min(bar["open"], bar["close"])
-                                   or bar["high"] < max(bar["open"], bar["close"])):
+                # Reject a non-finite/non-positive or internally inconsistent bar
+                # for live and historical alike, so a bad mark never propagates.
+                if (not all(math.isfinite(x) and x > 0 for x in bar.values())
+                        or bar["low"] > min(bar["open"], bar["close"])
+                        or bar["high"] < max(bar["open"], bar["close"])):
                     logger.warning("Invalid OHLC for %s on %s: %s", tkr, as_of, bar)
                     continue
                 out[tkr] = bar

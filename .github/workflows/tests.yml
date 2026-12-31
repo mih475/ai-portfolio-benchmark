@@ -68,5 +68,8 @@ jobs:
       - name: Run NaN-price guard test
         run: python3 v2/tests/test_nan_guard.py
 
+      - name: Run live-mark price + is_live test
+        run: python3 v2/tests/test_live_mark.py
+
       - name: Verify ChatGPT-v2 strict historical trade compliance (offline)
         run: python3 v2/tests/test_historical_compliance.py

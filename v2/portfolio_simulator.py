@@ -320,11 +320,18 @@ class PortfolioSimulator:
                 continue
 
             open_price = open_prices[ticker]
-            if os.getenv("BACKTEST_STRICT_PRICES") == "1" and (
-                not isinstance(open_price, (int, float))
-                or not math.isfinite(open_price) or open_price <= 0
-            ):
+            _bad_price = (not isinstance(open_price, (int, float))
+                          or not math.isfinite(open_price) or open_price <= 0)
+            if os.getenv("BACKTEST_STRICT_PRICES") == "1" and _bad_price:
                 raise ValueError(f"Invalid exact-session opening fill for {ticker} on {today}")
+            # Live/paper (strict off): never fill at a non-finite or non-positive
+            # price. A delisted/unsettled ticker can come back NaN; filling a SELL
+            # at NaN books $nan proceeds and permanently poisons cash. Skip the
+            # fill and let the order lapse instead.
+            if _bad_price:
+                logger.warning(f"[{self.agent_id}] Invalid open price for {ticker} "
+                               f"(${open_price}); skipping fill")
+                continue
 
             # Check LIMIT orders
             if order.order_type == OrderType.LIMIT:
