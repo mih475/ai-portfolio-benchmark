@@ -1,1735 +1,1806 @@
 [
- {
-  "date": "2026-11-09",
-  "agents": {
-   "claude_aggressive": {
-    "value": 10000.0,
-    "day_ret": 0.0,
-    "cum_ret": 0.0,
-    "cash_pct": 100.0,
-    "n_positions": 0,
-    "positions": [],
-    "max_drawdown": 0.0,
-    "fills_today": [],
-    "pending_next_open": [
-     {
-      "action": "BUY",
-      "ticker": "CELH",
-      "allocation_pct": 10
-     }
-    ]
-   },
-   "random_control": {
-    "value": 10000.0,
-    "day_ret": 0.0,
-    "cum_ret": 0.0,
-    "cash_pct": 100.0,
-    "n_positions": 0,
-    "positions": [],
-    "max_drawdown": 0.0,
-    "fills_today": [],
-    "pending_next_open": [
-     {
-      "action": "BUY",
-      "ticker": "LCID",
-      "allocation_pct": 10.99
-     },
-     {
-      "action": "BUY",
-      "ticker": "SNAP",
-      "allocation_pct": 6.49
-     }
-    ]
-   }
+  {
+    "date": "2026-11-09",
+    "agents": {
+      "claude_aggressive": {
+        "value": 10000.0,
+        "day_ret": 0.0,
+        "cum_ret": 0.0,
+        "cash_pct": 100.0,
+        "n_positions": 0,
+        "positions": [],
+        "max_drawdown": 0.0,
+        "fills_today": [],
+        "pending_next_open": [
+          {
+            "action": "BUY",
+            "ticker": "CELH",
+            "allocation_pct": 10
+          }
+        ]
+      },
+      "random_control": {
+        "value": 10000.0,
+        "day_ret": 0.0,
+        "cum_ret": 0.0,
+        "cash_pct": 100.0,
+        "n_positions": 0,
+        "positions": [],
+        "max_drawdown": 0.0,
+        "fills_today": [],
+        "pending_next_open": [
+          {
+            "action": "BUY",
+            "ticker": "LCID",
+            "allocation_pct": 10.99
+          },
+          {
+            "action": "BUY",
+            "ticker": "SNAP",
+            "allocation_pct": 6.49
+          }
+        ]
+      }
+    },
+    "spy": {
+      "value": 10000.0,
+      "cum_ret": 0.0
+    }
   },
-  "spy": {
-   "value": 10000.0,
-   "cum_ret": 0.0
-  }
- },
- {
-  "date": "2026-11-10",
-  "agents": {
-   "claude_aggressive": {
-    "value": 9993.85,
-    "day_ret": -0.000615,
-    "cum_ret": -0.000615,
-    "cash_pct": 90.1,
-    "n_positions": 1,
-    "positions": [
-     "CELH"
-    ],
-    "max_drawdown": 0.000615,
-    "fills_today": [
-     {
-      "action": "BUY",
-      "ticker": "CELH",
-      "shares": 30.3003,
-      "price": 33.003,
-      "trigger": "AGENT"
-     }
-    ],
-    "pending_next_open": []
-   },
-   "random_control": {
-    "value": 10000.0,
-    "day_ret": 0.0,
-    "cum_ret": 0.0,
-    "cash_pct": 100.0,
-    "n_positions": 0,
-    "positions": [],
-    "max_drawdown": 0.0,
-    "fills_today": [],
-    "pending_next_open": [
-     {
-      "action": "BUY",
-      "ticker": "PENN",
-      "allocation_pct": 12.08
-     },
-     {
-      "action": "BUY",
-      "ticker": "ARWR",
-      "allocation_pct": 10.73
-     },
-     {
-      "action": "BUY",
-      "ticker": "HPQ",
-      "allocation_pct": 14.95
-     }
-    ]
-   }
+  {
+    "date": "2026-11-10",
+    "agents": {
+      "claude_aggressive": {
+        "value": 9993.85,
+        "day_ret": -0.000615,
+        "cum_ret": -0.000615,
+        "cash_pct": 90.1,
+        "n_positions": 1,
+        "positions": [
+          "CELH"
+        ],
+        "max_drawdown": 0.000615,
+        "fills_today": [
+          {
+            "action": "BUY",
+            "ticker": "CELH",
+            "shares": 30.3003,
+            "price": 33.003,
+            "trigger": "AGENT"
+          }
+        ],
+        "pending_next_open": []
+      },
+      "random_control": {
+        "value": 10000.0,
+        "day_ret": 0.0,
+        "cum_ret": 0.0,
+        "cash_pct": 100.0,
+        "n_positions": 0,
+        "positions": [],
+        "max_drawdown": 0.0,
+        "fills_today": [],
+        "pending_next_open": [
+          {
+            "action": "BUY",
+            "ticker": "PENN",
+            "allocation_pct": 12.08
+          },
+          {
+            "action": "BUY",
+            "ticker": "ARWR",
+            "allocation_pct": 10.73
+          },
+          {
+            "action": "BUY",
+            "ticker": "HPQ",
+            "allocation_pct": 14.95
+          }
+        ]
+      }
+    },
+    "spy": {
+      "value": 9963.2,
+      "cum_ret": -0.00368
+    }
   },
-  "spy": {
-   "value": 9963.2,
-   "cum_ret": -0.00368
-  }
- },
- {
-  "date": "2026-11-11",
-  "agents": {
-   "claude_aggressive": {
-    "value": 10001.12,
-    "day_ret": 0.000728,
-    "cum_ret": 0.000112,
-    "cash_pct": 90.0,
-    "n_positions": 1,
-    "positions": [
-     "CELH"
-    ],
-    "max_drawdown": 0.0,
-    "fills_today": [],
-    "pending_next_open": []
-   },
-   "random_control": {
-    "value": 10000.96,
-    "day_ret": 9.6e-05,
-    "cum_ret": 9.6e-05,
-    "cash_pct": 62.2,
-    "n_positions": 3,
-    "positions": [
-     "ARWR",
-     "HPQ",
-     "PENN"
-    ],
-    "max_drawdown": 0.0,
-    "fills_today": [
-     {
-      "action": "BUY",
-      "ticker": "PENN",
-      "shares": 66.3073,
-      "price": 18.2182,
-      "trigger": "AGENT"
-     },
-     {
-      "action": "BUY",
-      "ticker": "ARWR",
-      "shares": 21.5871,
-      "price": 49.6997,
-      "trigger": "AGENT"
-     },
-     {
-      "action": "BUY",
-      "ticker": "HPQ",
-      "shares": 52.5763,
-      "price": 28.4284,
-      "trigger": "AGENT"
-     }
-    ],
-    "pending_next_open": [
-     {
-      "action": "SELL",
-      "ticker": "ARWR",
-      "allocation_pct": 100
-     },
-     {
-      "action": "SELL",
-      "ticker": "HPQ",
-      "allocation_pct": 100
-     },
-     {
-      "action": "BUY",
-      "ticker": "S",
-      "allocation_pct": 14.79
-     },
-     {
-      "action": "BUY",
-      "ticker": "CRSP",
-      "allocation_pct": 11.02
-     },
-     {
-      "action": "BUY",
-      "ticker": "FSLY",
-      "allocation_pct": 6.21
-     }
-    ]
-   }
+  {
+    "date": "2026-11-11",
+    "agents": {
+      "claude_aggressive": {
+        "value": 10001.12,
+        "day_ret": 0.000728,
+        "cum_ret": 0.000112,
+        "cash_pct": 90.0,
+        "n_positions": 1,
+        "positions": [
+          "CELH"
+        ],
+        "max_drawdown": 0.0,
+        "fills_today": [],
+        "pending_next_open": []
+      },
+      "random_control": {
+        "value": 10000.96,
+        "day_ret": 9.6e-05,
+        "cum_ret": 9.6e-05,
+        "cash_pct": 62.2,
+        "n_positions": 3,
+        "positions": [
+          "ARWR",
+          "HPQ",
+          "PENN"
+        ],
+        "max_drawdown": 0.0,
+        "fills_today": [
+          {
+            "action": "BUY",
+            "ticker": "PENN",
+            "shares": 66.3073,
+            "price": 18.2182,
+            "trigger": "AGENT"
+          },
+          {
+            "action": "BUY",
+            "ticker": "ARWR",
+            "shares": 21.5871,
+            "price": 49.6997,
+            "trigger": "AGENT"
+          },
+          {
+            "action": "BUY",
+            "ticker": "HPQ",
+            "shares": 52.5763,
+            "price": 28.4284,
+            "trigger": "AGENT"
+          }
+        ],
+        "pending_next_open": [
+          {
+            "action": "SELL",
+            "ticker": "ARWR",
+            "allocation_pct": 100
+          },
+          {
+            "action": "SELL",
+            "ticker": "HPQ",
+            "allocation_pct": 100
+          },
+          {
+            "action": "BUY",
+            "ticker": "S",
+            "allocation_pct": 14.79
+          },
+          {
+            "action": "BUY",
+            "ticker": "CRSP",
+            "allocation_pct": 11.02
+          },
+          {
+            "action": "BUY",
+            "ticker": "FSLY",
+            "allocation_pct": 6.21
+          }
+        ]
+      }
+    },
+    "spy": {
+      "value": 10094.59,
+      "cum_ret": 0.009459
+    }
   },
-  "spy": {
-   "value": 10094.59,
-   "cum_ret": 0.009459
-  }
- },
- {
-  "date": "2026-11-12",
-  "agents": {
-   "claude_aggressive": {
-    "value": 9966.28,
-    "day_ret": -0.003484,
-    "cum_ret": -0.003372,
-    "cash_pct": 90.3,
-    "n_positions": 1,
-    "positions": [
-     "CELH"
-    ],
-    "max_drawdown": 0.003484,
-    "fills_today": [],
-    "pending_next_open": []
-   },
-   "random_control": {
-    "value": 9907.98,
-    "day_ret": -0.009297,
-    "cum_ret": -0.009202,
-    "cash_pct": 88.3,
-    "n_positions": 1,
-    "positions": [
-     "PENN"
-    ],
-    "max_drawdown": 0.009297,
-    "fills_today": [
-     {
-      "action": "SELL",
-      "ticker": "ARWR",
-      "shares": 21.5871,
-      "price": 47.15,
-      "trigger": "AGENT"
-     },
-     {
-      "action": "SELL",
-      "ticker": "HPQ",
-      "shares": 52.5763,
-      "price": 28.593,
-      "trigger": "AGENT"
-     }
-    ],
-    "pending_next_open": []
-   }
+  {
+    "date": "2026-11-12",
+    "agents": {
+      "claude_aggressive": {
+        "value": 9966.28,
+        "day_ret": -0.003484,
+        "cum_ret": -0.003372,
+        "cash_pct": 90.3,
+        "n_positions": 1,
+        "positions": [
+          "CELH"
+        ],
+        "max_drawdown": 0.003484,
+        "fills_today": [],
+        "pending_next_open": []
+      },
+      "random_control": {
+        "value": 9907.98,
+        "day_ret": -0.009297,
+        "cum_ret": -0.009202,
+        "cash_pct": 88.3,
+        "n_positions": 1,
+        "positions": [
+          "PENN"
+        ],
+        "max_drawdown": 0.009297,
+        "fills_today": [
+          {
+            "action": "SELL",
+            "ticker": "ARWR",
+            "shares": 21.5871,
+            "price": 47.15,
+            "trigger": "AGENT"
+          },
+          {
+            "action": "SELL",
+            "ticker": "HPQ",
+            "shares": 52.5763,
+            "price": 28.593,
+            "trigger": "AGENT"
+          }
+        ],
+        "pending_next_open": []
+      }
+    },
+    "spy": {
+      "value": 10058.86,
+      "cum_ret": 0.005886
+    }
   },
-  "spy": {
-   "value": 10058.86,
-   "cum_ret": 0.005886
-  }
- },
- {
-  "date": "2026-11-13",
-  "agents": {
-   "claude_aggressive": {
-    "value": 9982.33,
-    "day_ret": 0.001611,
-    "cum_ret": -0.001767,
-    "cash_pct": 90.2,
-    "n_positions": 1,
-    "positions": [
-     "CELH"
-    ],
-    "max_drawdown": 0.001878,
-    "fills_today": [],
-    "pending_next_open": []
-   },
-   "random_control": {
-    "value": 9905.99,
-    "day_ret": -0.000201,
-    "cum_ret": -0.009401,
-    "cash_pct": 88.3,
-    "n_positions": 1,
-    "positions": [
-     "PENN"
-    ],
-    "max_drawdown": 0.009496,
-    "fills_today": [],
-    "pending_next_open": []
-   }
+  {
+    "date": "2026-11-13",
+    "agents": {
+      "claude_aggressive": {
+        "value": 9982.33,
+        "day_ret": 0.001611,
+        "cum_ret": -0.001767,
+        "cash_pct": 90.2,
+        "n_positions": 1,
+        "positions": [
+          "CELH"
+        ],
+        "max_drawdown": 0.001878,
+        "fills_today": [],
+        "pending_next_open": []
+      },
+      "random_control": {
+        "value": 9905.99,
+        "day_ret": -0.000201,
+        "cum_ret": -0.009401,
+        "cash_pct": 88.3,
+        "n_positions": 1,
+        "positions": [
+          "PENN"
+        ],
+        "max_drawdown": 0.009496,
+        "fills_today": [],
+        "pending_next_open": []
+      }
+    },
+    "spy": {
+      "value": 10022.32,
+      "cum_ret": 0.002232
+    }
   },
-  "spy": {
-   "value": 10022.32,
-   "cum_ret": 0.002232
-  }
- },
- {
-  "date": "2026-11-16",
-  "agents": {
-   "claude_aggressive": {
-    "value": 9956.58,
-    "day_ret": -0.00258,
-    "cum_ret": -0.004342,
-    "cash_pct": 90.4,
-    "n_positions": 1,
-    "positions": [
-     "CELH"
-    ],
-    "max_drawdown": 0.004454,
-    "fills_today": [],
-    "pending_next_open": []
-   },
-   "random_control": {
-    "value": 9924.56,
-    "day_ret": 0.001874,
-    "cum_ret": -0.007544,
-    "cash_pct": 88.1,
-    "n_positions": 1,
-    "positions": [
-     "PENN"
-    ],
-    "max_drawdown": 0.00764,
-    "fills_today": [],
-    "pending_next_open": []
-   }
+  {
+    "date": "2026-11-16",
+    "agents": {
+      "claude_aggressive": {
+        "value": 9956.58,
+        "day_ret": -0.00258,
+        "cum_ret": -0.004342,
+        "cash_pct": 90.4,
+        "n_positions": 1,
+        "positions": [
+          "CELH"
+        ],
+        "max_drawdown": 0.004454,
+        "fills_today": [],
+        "pending_next_open": []
+      },
+      "random_control": {
+        "value": 9924.56,
+        "day_ret": 0.001874,
+        "cum_ret": -0.007544,
+        "cash_pct": 88.1,
+        "n_positions": 1,
+        "positions": [
+          "PENN"
+        ],
+        "max_drawdown": 0.00764,
+        "fills_today": [],
+        "pending_next_open": []
+      }
+    },
+    "spy": {
+      "value": 9830.74,
+      "cum_ret": -0.016926
+    }
   },
-  "spy": {
-   "value": 9830.74,
-   "cum_ret": -0.016926
-  }
- },
- {
-  "date": "2026-11-17",
-  "agents": {
-   "claude_aggressive": {
-    "value": 9944.76,
-    "day_ret": -0.001187,
-    "cum_ret": -0.005524,
-    "cash_pct": 90.5,
-    "n_positions": 1,
-    "positions": [
-     "CELH"
-    ],
-    "max_drawdown": 0.005635,
-    "fills_today": [],
-    "pending_next_open": [
-     {
-      "action": "BUY",
-      "ticker": "CPRI",
-      "allocation_pct": 10
-     }
-    ]
-   },
-   "random_control": {
-    "value": 9947.76,
-    "day_ret": 0.002338,
-    "cum_ret": -0.005224,
-    "cash_pct": 87.9,
-    "n_positions": 1,
-    "positions": [
-     "PENN"
-    ],
-    "max_drawdown": 0.005319,
-    "fills_today": [],
-    "pending_next_open": [
-     {
-      "action": "BUY",
-      "ticker": "SOXL",
-      "allocation_pct": 10.97
-     }
-    ]
-   }
+  {
+    "date": "2026-11-17",
+    "agents": {
+      "claude_aggressive": {
+        "value": 9944.76,
+        "day_ret": -0.001187,
+        "cum_ret": -0.005524,
+        "cash_pct": 90.5,
+        "n_positions": 1,
+        "positions": [
+          "CELH"
+        ],
+        "max_drawdown": 0.005635,
+        "fills_today": [],
+        "pending_next_open": [
+          {
+            "action": "BUY",
+            "ticker": "CPRI",
+            "allocation_pct": 10
+          }
+        ]
+      },
+      "random_control": {
+        "value": 9947.76,
+        "day_ret": 0.002338,
+        "cum_ret": -0.005224,
+        "cash_pct": 87.9,
+        "n_positions": 1,
+        "positions": [
+          "PENN"
+        ],
+        "max_drawdown": 0.005319,
+        "fills_today": [],
+        "pending_next_open": [
+          {
+            "action": "BUY",
+            "ticker": "SOXL",
+            "allocation_pct": 10.97
+          }
+        ]
+      }
+    },
+    "spy": {
+      "value": 9730.97,
+      "cum_ret": -0.026903
+    }
   },
-  "spy": {
-   "value": 9730.97,
-   "cum_ret": -0.026903
-  }
- },
- {
-  "date": "2026-11-18",
-  "agents": {
-   "claude_aggressive": {
-    "value": 10019.21,
-    "day_ret": 0.007486,
-    "cum_ret": 0.001921,
-    "cash_pct": 79.9,
-    "n_positions": 2,
-    "positions": [
-     "CELH",
-     "CPRI"
-    ],
-    "max_drawdown": 0.0,
-    "fills_today": [
-     {
-      "action": "BUY",
-      "ticker": "CPRI",
-      "shares": 52.5859,
-      "price": 18.9489,
-      "trigger": "AGENT"
-     }
-    ],
-    "pending_next_open": []
-   },
-   "random_control": {
-    "value": 9984.23,
-    "day_ret": 0.003666,
-    "cum_ret": -0.001577,
-    "cash_pct": 87.6,
-    "n_positions": 1,
-    "positions": [
-     "PENN"
-    ],
-    "max_drawdown": 0.001673,
-    "fills_today": [],
-    "pending_next_open": [
-     {
-      "action": "BUY",
-      "ticker": "CRSP",
-      "allocation_pct": 14.32
-     },
-     {
-      "action": "BUY",
-      "ticker": "SNAP",
-      "allocation_pct": 13.59
-     }
-    ]
-   }
+  {
+    "date": "2026-11-18",
+    "agents": {
+      "claude_aggressive": {
+        "value": 10019.21,
+        "day_ret": 0.007486,
+        "cum_ret": 0.001921,
+        "cash_pct": 79.9,
+        "n_positions": 2,
+        "positions": [
+          "CELH",
+          "CPRI"
+        ],
+        "max_drawdown": 0.0,
+        "fills_today": [
+          {
+            "action": "BUY",
+            "ticker": "CPRI",
+            "shares": 52.5859,
+            "price": 18.9489,
+            "trigger": "AGENT"
+          }
+        ],
+        "pending_next_open": []
+      },
+      "random_control": {
+        "value": 9984.23,
+        "day_ret": 0.003666,
+        "cum_ret": -0.001577,
+        "cash_pct": 87.6,
+        "n_positions": 1,
+        "positions": [
+          "PENN"
+        ],
+        "max_drawdown": 0.001673,
+        "fills_today": [],
+        "pending_next_open": [
+          {
+            "action": "BUY",
+            "ticker": "CRSP",
+            "allocation_pct": 14.32
+          },
+          {
+            "action": "BUY",
+            "ticker": "SNAP",
+            "allocation_pct": 13.59
+          }
+        ]
+      }
+    },
+    "spy": {
+      "value": 9701.21,
+      "cum_ret": -0.029879
+    }
   },
-  "spy": {
-   "value": 9701.21,
-   "cum_ret": -0.029879
-  }
- },
- {
-  "date": "2026-11-19",
-  "agents": {
-   "claude_aggressive": {
-    "value": 9907.22,
-    "day_ret": -0.011178,
-    "cum_ret": -0.009278,
-    "cash_pct": 80.8,
-    "n_positions": 2,
-    "positions": [
-     "CELH",
-     "CPRI"
-    ],
-    "max_drawdown": 0.011178,
-    "fills_today": [],
-    "pending_next_open": []
-   },
-   "random_control": {
-    "value": 9965.67,
-    "day_ret": -0.00186,
-    "cum_ret": -0.003433,
-    "cash_pct": 87.8,
-    "n_positions": 1,
-    "positions": [
-     "PENN"
-    ],
-    "max_drawdown": 0.003529,
-    "fills_today": [],
-    "pending_next_open": [
-     {
-      "action": "BUY",
-      "ticker": "CELH",
-      "allocation_pct": 10.7
-     },
-     {
-      "action": "BUY",
-      "ticker": "CPRI",
-      "allocation_pct": 10.33
-     }
-    ]
-   }
+  {
+    "date": "2026-11-19",
+    "agents": {
+      "claude_aggressive": {
+        "value": 9907.22,
+        "day_ret": -0.011178,
+        "cum_ret": -0.009278,
+        "cash_pct": 80.8,
+        "n_positions": 2,
+        "positions": [
+          "CELH",
+          "CPRI"
+        ],
+        "max_drawdown": 0.011178,
+        "fills_today": [],
+        "pending_next_open": []
+      },
+      "random_control": {
+        "value": 9965.67,
+        "day_ret": -0.00186,
+        "cum_ret": -0.003433,
+        "cash_pct": 87.8,
+        "n_positions": 1,
+        "positions": [
+          "PENN"
+        ],
+        "max_drawdown": 0.003529,
+        "fills_today": [],
+        "pending_next_open": [
+          {
+            "action": "BUY",
+            "ticker": "CELH",
+            "allocation_pct": 10.7
+          },
+          {
+            "action": "BUY",
+            "ticker": "CPRI",
+            "allocation_pct": 10.33
+          }
+        ]
+      }
+    },
+    "spy": {
+      "value": 9510.82,
+      "cum_ret": -0.048918
+    }
   },
-  "spy": {
-   "value": 9510.82,
-   "cum_ret": -0.048918
-  }
- },
- {
-  "date": "2026-11-20",
-  "agents": {
-   "claude_aggressive": {
-    "value": 9844.99,
-    "day_ret": -0.006281,
-    "cum_ret": -0.015501,
-    "cash_pct": 90.6,
-    "n_positions": 1,
-    "positions": [
-     "CPRI"
-    ],
-    "max_drawdown": 0.017388,
-    "fills_today": [
-     {
-      "action": "SELL",
-      "ticker": "CELH",
-      "shares": 30.3003,
-      "price": 30.3324,
-      "trigger": "STOP_LOSS"
-     }
-    ],
-    "pending_next_open": [
-     {
-      "action": "SELL",
-      "ticker": "CPRI",
-      "allocation_pct": 100
-     },
-     {
-      "action": "BUY",
-      "ticker": "PENN",
-      "allocation_pct": 10
-     }
-    ]
-   },
-   "random_control": {
-    "value": 9829.29,
-    "day_ret": -0.013685,
-    "cum_ret": -0.017071,
-    "cash_pct": 67.6,
-    "n_positions": 3,
-    "positions": [
-     "CELH",
-     "CPRI",
-     "PENN"
-    ],
-    "max_drawdown": 0.017165,
-    "fills_today": [
-     {
-      "action": "BUY",
-      "ticker": "CELH",
-      "shares": 35.1622,
-      "price": 30.4304,
-      "trigger": "AGENT"
-     },
-     {
-      "action": "BUY",
-      "ticker": "CPRI",
-      "shares": 56.3857,
-      "price": 18.3183,
-      "trigger": "AGENT"
-     }
-    ],
-    "pending_next_open": [
-     {
-      "action": "SELL",
-      "ticker": "CPRI",
-      "allocation_pct": 100
-     },
-     {
-      "action": "BUY",
-      "ticker": "ARWR",
-      "allocation_pct": 14.44
-     },
-     {
-      "action": "BUY",
-      "ticker": "ENPH",
-      "allocation_pct": 6.01
-     },
-     {
-      "action": "BUY",
-      "ticker": "RGTI",
-      "allocation_pct": 8.61
-     }
-    ]
-   }
+  {
+    "date": "2026-11-20",
+    "agents": {
+      "claude_aggressive": {
+        "value": 9844.99,
+        "day_ret": -0.006281,
+        "cum_ret": -0.015501,
+        "cash_pct": 90.6,
+        "n_positions": 1,
+        "positions": [
+          "CPRI"
+        ],
+        "max_drawdown": 0.017388,
+        "fills_today": [
+          {
+            "action": "SELL",
+            "ticker": "CELH",
+            "shares": 30.3003,
+            "price": 30.3324,
+            "trigger": "STOP_LOSS"
+          }
+        ],
+        "pending_next_open": [
+          {
+            "action": "SELL",
+            "ticker": "CPRI",
+            "allocation_pct": 100
+          },
+          {
+            "action": "BUY",
+            "ticker": "PENN",
+            "allocation_pct": 10
+          }
+        ]
+      },
+      "random_control": {
+        "value": 9829.29,
+        "day_ret": -0.013685,
+        "cum_ret": -0.017071,
+        "cash_pct": 67.6,
+        "n_positions": 3,
+        "positions": [
+          "CELH",
+          "CPRI",
+          "PENN"
+        ],
+        "max_drawdown": 0.017165,
+        "fills_today": [
+          {
+            "action": "BUY",
+            "ticker": "CELH",
+            "shares": 35.1622,
+            "price": 30.4304,
+            "trigger": "AGENT"
+          },
+          {
+            "action": "BUY",
+            "ticker": "CPRI",
+            "shares": 56.3857,
+            "price": 18.3183,
+            "trigger": "AGENT"
+          }
+        ],
+        "pending_next_open": [
+          {
+            "action": "SELL",
+            "ticker": "CPRI",
+            "allocation_pct": 100
+          },
+          {
+            "action": "BUY",
+            "ticker": "ARWR",
+            "allocation_pct": 14.44
+          },
+          {
+            "action": "BUY",
+            "ticker": "ENPH",
+            "allocation_pct": 6.01
+          },
+          {
+            "action": "BUY",
+            "ticker": "RGTI",
+            "allocation_pct": 8.61
+          }
+        ]
+      }
+    },
+    "spy": {
+      "value": 9164.6,
+      "cum_ret": -0.08354
+    }
   },
-  "spy": {
-   "value": 9164.6,
-   "cum_ret": -0.08354
-  }
- },
- {
-  "date": "2026-11-24",
-  "agents": {
-   "claude_aggressive": {
-    "value": 9844.34,
-    "day_ret": -6.7e-05,
-    "cum_ret": -0.015566,
-    "cash_pct": 90.2,
-    "n_positions": 1,
-    "positions": [
-     "PENN"
-    ],
-    "max_drawdown": 0.017454,
-    "fills_today": [
-     {
-      "action": "SELL",
-      "ticker": "CPRI",
-      "shares": 52.5859,
-      "price": 17.9121,
-      "trigger": "AGENT"
-     },
-     {
-      "action": "BUY",
-      "ticker": "PENN",
-      "shares": 53.4421,
-      "price": 18.4584,
-      "trigger": "AGENT"
-     }
-    ],
-    "pending_next_open": [
-     {
-      "action": "BUY",
-      "ticker": "U",
-      "allocation_pct": 10
-     },
-     {
-      "action": "BUY",
-      "ticker": "IMVT",
-      "allocation_pct": 8
-     }
-    ]
-   },
-   "random_control": {
-    "value": 9961.8,
-    "day_ret": 0.013481,
-    "cum_ret": -0.00382,
-    "cash_pct": 47.9,
-    "n_positions": 5,
-    "positions": [
-     "ARWR",
-     "CELH",
-     "ENPH",
-     "PENN",
-     "RGTI"
-    ],
-    "max_drawdown": 0.003916,
-    "fills_today": [
-     {
-      "action": "SELL",
-      "ticker": "CPRI",
-      "shares": 56.3857,
-      "price": 17.9121,
-      "trigger": "AGENT"
-     },
-     {
-      "action": "BUY",
-      "ticker": "ARWR",
-      "shares": 32.4656,
-      "price": 44.1241,
-      "trigger": "AGENT"
-     },
-     {
-      "action": "BUY",
-      "ticker": "ENPH",
-      "shares": 29.0224,
-      "price": 20.5405,
-      "trigger": "AGENT"
-     },
-     {
-      "action": "BUY",
-      "ticker": "RGTI",
-      "shares": 109.375,
-      "price": 7.8078,
-      "trigger": "AGENT"
-     }
-    ],
-    "pending_next_open": [
-     {
-      "action": "BUY",
-      "ticker": "HPQ",
-      "allocation_pct": 14.41
-     },
-     {
-      "action": "BUY",
-      "ticker": "RIVN",
-      "allocation_pct": 13.87
-     },
-     {
-      "action": "BUY",
-      "ticker": "GTLB",
-      "allocation_pct": 14.58
-     }
-    ]
-   }
+  {
+    "date": "2026-11-24",
+    "agents": {
+      "claude_aggressive": {
+        "value": 9844.34,
+        "day_ret": -6.7e-05,
+        "cum_ret": -0.015566,
+        "cash_pct": 90.2,
+        "n_positions": 1,
+        "positions": [
+          "PENN"
+        ],
+        "max_drawdown": 0.017454,
+        "fills_today": [
+          {
+            "action": "SELL",
+            "ticker": "CPRI",
+            "shares": 52.5859,
+            "price": 17.9121,
+            "trigger": "AGENT"
+          },
+          {
+            "action": "BUY",
+            "ticker": "PENN",
+            "shares": 53.4421,
+            "price": 18.4584,
+            "trigger": "AGENT"
+          }
+        ],
+        "pending_next_open": [
+          {
+            "action": "BUY",
+            "ticker": "U",
+            "allocation_pct": 10
+          },
+          {
+            "action": "BUY",
+            "ticker": "IMVT",
+            "allocation_pct": 8
+          }
+        ]
+      },
+      "random_control": {
+        "value": 9961.8,
+        "day_ret": 0.013481,
+        "cum_ret": -0.00382,
+        "cash_pct": 47.9,
+        "n_positions": 5,
+        "positions": [
+          "ARWR",
+          "CELH",
+          "ENPH",
+          "PENN",
+          "RGTI"
+        ],
+        "max_drawdown": 0.003916,
+        "fills_today": [
+          {
+            "action": "SELL",
+            "ticker": "CPRI",
+            "shares": 56.3857,
+            "price": 17.9121,
+            "trigger": "AGENT"
+          },
+          {
+            "action": "BUY",
+            "ticker": "ARWR",
+            "shares": 32.4656,
+            "price": 44.1241,
+            "trigger": "AGENT"
+          },
+          {
+            "action": "BUY",
+            "ticker": "ENPH",
+            "shares": 29.0224,
+            "price": 20.5405,
+            "trigger": "AGENT"
+          },
+          {
+            "action": "BUY",
+            "ticker": "RGTI",
+            "shares": 109.375,
+            "price": 7.8078,
+            "trigger": "AGENT"
+          }
+        ],
+        "pending_next_open": [
+          {
+            "action": "BUY",
+            "ticker": "HPQ",
+            "allocation_pct": 14.41
+          },
+          {
+            "action": "BUY",
+            "ticker": "RIVN",
+            "allocation_pct": 13.87
+          },
+          {
+            "action": "BUY",
+            "ticker": "GTLB",
+            "allocation_pct": 14.58
+          }
+        ]
+      }
+    },
+    "spy": {
+      "value": 9549.48,
+      "cum_ret": -0.045052
+    }
   },
-  "spy": {
-   "value": 9549.48,
-   "cum_ret": -0.045052
-  }
- },
- {
-  "date": "2026-11-25",
-  "agents": {
-   "claude_aggressive": {
-    "value": 9909.39,
-    "day_ret": 0.006608,
-    "cum_ret": -0.009061,
-    "cash_pct": 71.7,
-    "n_positions": 3,
-    "positions": [
-     "IMVT",
-     "PENN",
-     "U"
-    ],
-    "max_drawdown": 0.010961,
-    "fills_today": [
-     {
-      "action": "BUY",
-      "ticker": "U",
-      "shares": 20.9619,
-      "price": 46.8968,
-      "trigger": "AGENT"
-     },
-     {
-      "action": "BUY",
-      "ticker": "IMVT",
-      "shares": 22.273,
-      "price": 35.3053,
-      "trigger": "AGENT"
-     }
-    ],
-    "pending_next_open": []
-   },
-   "random_control": {
-    "value": 10114.88,
-    "day_ret": 0.015367,
-    "cum_ret": 0.011488,
-    "cash_pct": 18.3,
-    "n_positions": 6,
-    "positions": [
-     "ARWR",
-     "CELH",
-     "GTLB",
-     "HPQ",
-     "PENN",
-     "RIVN"
-    ],
-    "max_drawdown": 0.0,
-    "fills_today": [
-     {
-      "action": "SELL",
-      "ticker": "ENPH",
-      "shares": 29.0224,
-      "price": 19.4805,
-      "trigger": "STOP_LOSS"
-     },
-     {
-      "action": "SELL",
-      "ticker": "RGTI",
-      "shares": 109.375,
-      "price": 6.8718,
-      "trigger": "STOP_LOSS"
-     },
-     {
-      "action": "BUY",
-      "ticker": "HPQ",
-      "shares": 47.5375,
-      "price": 29.98,
-      "trigger": "AGENT"
-     },
-     {
-      "action": "BUY",
-      "ticker": "RIVN",
-      "shares": 123.2197,
-      "price": 11.1311,
-      "trigger": "AGENT"
-     },
-     {
-      "action": "BUY",
-      "ticker": "GTLB",
-      "shares": 33.1067,
-      "price": 43.5435,
-      "trigger": "AGENT"
-     }
-    ],
-    "pending_next_open": [
-     {
-      "action": "BUY",
-      "ticker": "ASAN",
-      "allocation_pct": 9.27
-     },
-     {
-      "action": "BUY",
-      "ticker": "NTLA",
-      "allocation_pct": 5.12
-     },
-     {
-      "action": "BUY",
-      "ticker": "RUN",
-      "allocation_pct": 7.41
-     }
-    ]
-   }
+  {
+    "date": "2026-11-25",
+    "agents": {
+      "claude_aggressive": {
+        "value": 9909.39,
+        "day_ret": 0.006608,
+        "cum_ret": -0.009061,
+        "cash_pct": 71.7,
+        "n_positions": 3,
+        "positions": [
+          "IMVT",
+          "PENN",
+          "U"
+        ],
+        "max_drawdown": 0.010961,
+        "fills_today": [
+          {
+            "action": "BUY",
+            "ticker": "U",
+            "shares": 20.9619,
+            "price": 46.8968,
+            "trigger": "AGENT"
+          },
+          {
+            "action": "BUY",
+            "ticker": "IMVT",
+            "shares": 22.273,
+            "price": 35.3053,
+            "trigger": "AGENT"
+          }
+        ],
+        "pending_next_open": []
+      },
+      "random_control": {
+        "value": 10114.88,
+        "day_ret": 0.015367,
+        "cum_ret": 0.011488,
+        "cash_pct": 18.3,
+        "n_positions": 6,
+        "positions": [
+          "ARWR",
+          "CELH",
+          "GTLB",
+          "HPQ",
+          "PENN",
+          "RIVN"
+        ],
+        "max_drawdown": 0.0,
+        "fills_today": [
+          {
+            "action": "SELL",
+            "ticker": "ENPH",
+            "shares": 29.0224,
+            "price": 19.4805,
+            "trigger": "STOP_LOSS"
+          },
+          {
+            "action": "SELL",
+            "ticker": "RGTI",
+            "shares": 109.375,
+            "price": 6.8718,
+            "trigger": "STOP_LOSS"
+          },
+          {
+            "action": "BUY",
+            "ticker": "HPQ",
+            "shares": 47.5375,
+            "price": 29.98,
+            "trigger": "AGENT"
+          },
+          {
+            "action": "BUY",
+            "ticker": "RIVN",
+            "shares": 123.2197,
+            "price": 11.1311,
+            "trigger": "AGENT"
+          },
+          {
+            "action": "BUY",
+            "ticker": "GTLB",
+            "shares": 33.1067,
+            "price": 43.5435,
+            "trigger": "AGENT"
+          }
+        ],
+        "pending_next_open": [
+          {
+            "action": "BUY",
+            "ticker": "ASAN",
+            "allocation_pct": 9.27
+          },
+          {
+            "action": "BUY",
+            "ticker": "NTLA",
+            "allocation_pct": 5.12
+          },
+          {
+            "action": "BUY",
+            "ticker": "RUN",
+            "allocation_pct": 7.41
+          }
+        ]
+      }
+    },
+    "spy": {
+      "value": 9521.85,
+      "cum_ret": -0.047815
+    }
   },
-  "spy": {
-   "value": 9521.85,
-   "cum_ret": -0.047815
-  }
- },
- {
-  "date": "2026-11-27",
-  "agents": {
-   "claude_aggressive": {
-    "value": 10020.71,
-    "day_ret": 0.011234,
-    "cum_ret": 0.002071,
-    "cash_pct": 70.9,
-    "n_positions": 3,
-    "positions": [
-     "IMVT",
-     "PENN",
-     "U"
-    ],
-    "max_drawdown": 0.0,
-    "fills_today": [],
-    "pending_next_open": []
-   },
-   "random_control": {
-    "value": 10338.5,
-    "day_ret": 0.022108,
-    "cum_ret": 0.03385,
-    "cash_pct": -3.6,
-    "n_positions": 9,
-    "positions": [
-     "ARWR",
-     "ASAN",
-     "CELH",
-     "GTLB",
-     "HPQ",
-     "NTLA",
-     "PENN",
-     "RIVN",
-     "RUN"
-    ],
-    "max_drawdown": 0.0,
-    "fills_today": [
-     {
-      "action": "BUY",
-      "ticker": "ASAN",
-      "shares": 97.2691,
-      "price": 9.7297,
-      "trigger": "AGENT"
-     },
-     {
-      "action": "BUY",
-      "ticker": "NTLA",
-      "shares": 50.158,
-      "price": 10.4204,
-      "trigger": "AGENT"
-     },
-     {
-      "action": "BUY",
-      "ticker": "RUN",
-      "shares": 105.6835,
-      "price": 7.1572,
-      "trigger": "AGENT"
-     }
-    ],
-    "pending_next_open": []
-   }
+  {
+    "date": "2026-11-27",
+    "agents": {
+      "claude_aggressive": {
+        "value": 10020.71,
+        "day_ret": 0.011234,
+        "cum_ret": 0.002071,
+        "cash_pct": 70.9,
+        "n_positions": 3,
+        "positions": [
+          "IMVT",
+          "PENN",
+          "U"
+        ],
+        "max_drawdown": 0.0,
+        "fills_today": [],
+        "pending_next_open": []
+      },
+      "random_control": {
+        "value": 10338.5,
+        "day_ret": 0.022108,
+        "cum_ret": 0.03385,
+        "cash_pct": -3.6,
+        "n_positions": 9,
+        "positions": [
+          "ARWR",
+          "ASAN",
+          "CELH",
+          "GTLB",
+          "HPQ",
+          "NTLA",
+          "PENN",
+          "RIVN",
+          "RUN"
+        ],
+        "max_drawdown": 0.0,
+        "fills_today": [
+          {
+            "action": "BUY",
+            "ticker": "ASAN",
+            "shares": 97.2691,
+            "price": 9.7297,
+            "trigger": "AGENT"
+          },
+          {
+            "action": "BUY",
+            "ticker": "NTLA",
+            "shares": 50.158,
+            "price": 10.4204,
+            "trigger": "AGENT"
+          },
+          {
+            "action": "BUY",
+            "ticker": "RUN",
+            "shares": 105.6835,
+            "price": 7.1572,
+            "trigger": "AGENT"
+          }
+        ],
+        "pending_next_open": []
+      }
+    },
+    "spy": {
+      "value": 9676.23,
+      "cum_ret": -0.032377
+    }
   },
-  "spy": {
-   "value": 9676.23,
-   "cum_ret": -0.032377
-  }
- },
- {
-  "date": "2026-12-02",
-  "agents": {
-   "claude_aggressive": {
-    "value": 10073.9,
-    "day_ret": 0.005308,
-    "cum_ret": 0.00739,
-    "cash_pct": 70.6,
-    "n_positions": 3,
-    "positions": [
-     "IMVT",
-     "PENN",
-     "U"
-    ],
-    "max_drawdown": 0.0,
-    "fills_today": [],
-    "pending_next_open": [
-     {
-      "action": "BUY",
-      "ticker": "ERAS",
-      "allocation_pct": 10
-     },
-     {
-      "action": "BUY",
-      "ticker": "CELH",
-      "allocation_pct": 8
-     }
-    ]
-   },
-   "random_control": {
-    "value": 10717.01,
-    "day_ret": 0.036612,
-    "cum_ret": 0.071701,
-    "cash_pct": 27.1,
-    "n_positions": 7,
-    "positions": [
-     "ASAN",
-     "CELH",
-     "GTLB",
-     "HPQ",
-     "NTLA",
-     "PENN",
-     "RUN"
-    ],
-    "max_drawdown": 0.0,
-    "fills_today": [
-     {
-      "action": "SELL",
-      "ticker": "ARWR",
-      "shares": 32.4656,
-      "price": 54.0959,
-      "trigger": "TAKE_PROFIT"
-     },
-     {
-      "action": "SELL",
-      "ticker": "RIVN",
-      "shares": 123.2197,
-      "price": 12.3654,
-      "trigger": "TAKE_PROFIT"
-     }
-    ],
-    "pending_next_open": [
-     {
-      "action": "SELL",
-      "ticker": "CELH",
-      "allocation_pct": 100
-     },
-     {
-      "action": "SELL",
-      "ticker": "NTLA",
-      "allocation_pct": 100
-     },
-     {
-      "action": "SELL",
-      "ticker": "RUN",
-      "allocation_pct": 100
-     },
-     {
-      "action": "BUY",
-      "ticker": "CPRI",
-      "allocation_pct": 7.42
-     },
-     {
-      "action": "BUY",
-      "ticker": "CHPT",
-      "allocation_pct": 8.28
-     }
-    ]
-   }
+  {
+    "date": "2026-12-02",
+    "agents": {
+      "claude_aggressive": {
+        "value": 10073.9,
+        "day_ret": 0.005308,
+        "cum_ret": 0.00739,
+        "cash_pct": 70.6,
+        "n_positions": 3,
+        "positions": [
+          "IMVT",
+          "PENN",
+          "U"
+        ],
+        "max_drawdown": 0.0,
+        "fills_today": [],
+        "pending_next_open": [
+          {
+            "action": "BUY",
+            "ticker": "ERAS",
+            "allocation_pct": 10
+          },
+          {
+            "action": "BUY",
+            "ticker": "CELH",
+            "allocation_pct": 8
+          }
+        ]
+      },
+      "random_control": {
+        "value": 10717.01,
+        "day_ret": 0.036612,
+        "cum_ret": 0.071701,
+        "cash_pct": 27.1,
+        "n_positions": 7,
+        "positions": [
+          "ASAN",
+          "CELH",
+          "GTLB",
+          "HPQ",
+          "NTLA",
+          "PENN",
+          "RUN"
+        ],
+        "max_drawdown": 0.0,
+        "fills_today": [
+          {
+            "action": "SELL",
+            "ticker": "ARWR",
+            "shares": 32.4656,
+            "price": 54.0959,
+            "trigger": "TAKE_PROFIT"
+          },
+          {
+            "action": "SELL",
+            "ticker": "RIVN",
+            "shares": 123.2197,
+            "price": 12.3654,
+            "trigger": "TAKE_PROFIT"
+          }
+        ],
+        "pending_next_open": [
+          {
+            "action": "SELL",
+            "ticker": "CELH",
+            "allocation_pct": 100
+          },
+          {
+            "action": "SELL",
+            "ticker": "NTLA",
+            "allocation_pct": 100
+          },
+          {
+            "action": "SELL",
+            "ticker": "RUN",
+            "allocation_pct": 100
+          },
+          {
+            "action": "BUY",
+            "ticker": "CPRI",
+            "allocation_pct": 7.42
+          },
+          {
+            "action": "BUY",
+            "ticker": "CHPT",
+            "allocation_pct": 8.28
+          }
+        ]
+      }
+    },
+    "spy": {
+      "value": 9816.26,
+      "cum_ret": -0.018374
+    }
   },
-  "spy": {
-   "value": 9816.26,
-   "cum_ret": -0.018374
-  }
- },
- {
-  "date": "2026-12-03",
-  "agents": {
-   "claude_aggressive": {
-    "value": 10127.64,
-    "day_ret": 0.005334,
-    "cum_ret": 0.012764,
-    "cash_pct": 52.3,
-    "n_positions": 5,
-    "positions": [
-     "CELH",
-     "ERAS",
-     "IMVT",
-     "PENN",
-     "U"
-    ],
-    "max_drawdown": 0.0,
-    "fills_today": [
-     {
-      "action": "BUY",
-      "ticker": "ERAS",
-      "shares": 54.5986,
-      "price": 18.3984,
-      "trigger": "AGENT"
-     },
-     {
-      "action": "BUY",
-      "ticker": "CELH",
-      "shares": 26.5632,
-      "price": 30.2502,
-      "trigger": "AGENT"
-     }
-    ],
-    "pending_next_open": []
-   },
-   "random_control": {
-    "value": 10641.11,
-    "day_ret": -0.007082,
-    "cum_ret": 0.064111,
-    "cash_pct": 42.1,
-    "n_positions": 5,
-    "positions": [
-     "CHPT",
-     "CPRI",
-     "GTLB",
-     "HPQ",
-     "PENN"
-    ],
-    "max_drawdown": 0.007082,
-    "fills_today": [
-     {
-      "action": "SELL",
-      "ticker": "ASAN",
-      "shares": 97.2691,
-      "price": 8.7912,
-      "trigger": "STOP_LOSS"
-     },
-     {
-      "action": "SELL",
-      "ticker": "CELH",
-      "shares": 35.1622,
-      "price": 30.1898,
-      "trigger": "AGENT"
-     },
-     {
-      "action": "SELL",
-      "ticker": "NTLA",
-      "shares": 50.158,
-      "price": 11.3686,
-      "trigger": "AGENT"
-     },
-     {
-      "action": "SELL",
-      "ticker": "RUN",
-      "shares": 105.6835,
-      "price": 7.2128,
-      "trigger": "AGENT"
-     },
-     {
-      "action": "BUY",
-      "ticker": "CPRI",
-      "shares": 44.9779,
-      "price": 17.6276,
-      "trigger": "AGENT"
-     },
-     {
-      "action": "BUY",
-      "ticker": "CHPT",
-      "shares": 101.5859,
-      "price": 8.7087,
-      "trigger": "AGENT"
-     }
-    ],
-    "pending_next_open": [
-     {
-      "action": "SELL",
-      "ticker": "CHPT",
-      "allocation_pct": 100
-     },
-     {
-      "action": "BUY",
-      "ticker": "RIOT",
-      "allocation_pct": 11.72
-     }
-    ]
-   }
+  {
+    "date": "2026-12-03",
+    "agents": {
+      "claude_aggressive": {
+        "value": 10127.64,
+        "day_ret": 0.005334,
+        "cum_ret": 0.012764,
+        "cash_pct": 52.3,
+        "n_positions": 5,
+        "positions": [
+          "CELH",
+          "ERAS",
+          "IMVT",
+          "PENN",
+          "U"
+        ],
+        "max_drawdown": 0.0,
+        "fills_today": [
+          {
+            "action": "BUY",
+            "ticker": "ERAS",
+            "shares": 54.5986,
+            "price": 18.3984,
+            "trigger": "AGENT"
+          },
+          {
+            "action": "BUY",
+            "ticker": "CELH",
+            "shares": 26.5632,
+            "price": 30.2502,
+            "trigger": "AGENT"
+          }
+        ],
+        "pending_next_open": []
+      },
+      "random_control": {
+        "value": 10641.11,
+        "day_ret": -0.007082,
+        "cum_ret": 0.064111,
+        "cash_pct": 42.1,
+        "n_positions": 5,
+        "positions": [
+          "CHPT",
+          "CPRI",
+          "GTLB",
+          "HPQ",
+          "PENN"
+        ],
+        "max_drawdown": 0.007082,
+        "fills_today": [
+          {
+            "action": "SELL",
+            "ticker": "ASAN",
+            "shares": 97.2691,
+            "price": 8.7912,
+            "trigger": "STOP_LOSS"
+          },
+          {
+            "action": "SELL",
+            "ticker": "CELH",
+            "shares": 35.1622,
+            "price": 30.1898,
+            "trigger": "AGENT"
+          },
+          {
+            "action": "SELL",
+            "ticker": "NTLA",
+            "shares": 50.158,
+            "price": 11.3686,
+            "trigger": "AGENT"
+          },
+          {
+            "action": "SELL",
+            "ticker": "RUN",
+            "shares": 105.6835,
+            "price": 7.2128,
+            "trigger": "AGENT"
+          },
+          {
+            "action": "BUY",
+            "ticker": "CPRI",
+            "shares": 44.9779,
+            "price": 17.6276,
+            "trigger": "AGENT"
+          },
+          {
+            "action": "BUY",
+            "ticker": "CHPT",
+            "shares": 101.5859,
+            "price": 8.7087,
+            "trigger": "AGENT"
+          }
+        ],
+        "pending_next_open": [
+          {
+            "action": "SELL",
+            "ticker": "CHPT",
+            "allocation_pct": 100
+          },
+          {
+            "action": "BUY",
+            "ticker": "RIOT",
+            "allocation_pct": 11.72
+          }
+        ]
+      }
+    },
+    "spy": {
+      "value": 9820.51,
+      "cum_ret": -0.017949
+    }
   },
-  "spy": {
-   "value": 9820.51,
-   "cum_ret": -0.017949
-  }
- },
- {
-  "date": "2026-12-04",
-  "agents": {
-   "claude_aggressive": {
-    "value": 10123.75,
-    "day_ret": -0.000384,
-    "cum_ret": 0.012375,
-    "cash_pct": 52.4,
-    "n_positions": 5,
-    "positions": [
-     "CELH",
-     "ERAS",
-     "IMVT",
-     "PENN",
-     "U"
-    ],
-    "max_drawdown": 0.000384,
-    "fills_today": [],
-    "pending_next_open": []
-   },
-   "random_control": {
-    "value": 10992.29,
-    "day_ret": 0.033002,
-    "cum_ret": 0.099229,
-    "cash_pct": 40.8,
-    "n_positions": 5,
-    "positions": [
-     "CPRI",
-     "GTLB",
-     "HPQ",
-     "PENN",
-     "RIOT"
-    ],
-    "max_drawdown": 0.0,
-    "fills_today": [
-     {
-      "action": "SELL",
-      "ticker": "CHPT",
-      "shares": 101.5859,
-      "price": 12.9108,
-      "trigger": "TAKE_PROFIT"
-     },
-     {
-      "action": "BUY",
-      "ticker": "RIOT",
-      "shares": 66.6537,
-      "price": 19.5595,
-      "trigger": "AGENT"
-     }
-    ],
-    "pending_next_open": [
-     {
-      "action": "SELL",
-      "ticker": "HPQ",
-      "allocation_pct": 100
-     },
-     {
-      "action": "BUY",
-      "ticker": "CLSK",
-      "allocation_pct": 9.57
-     },
-     {
-      "action": "BUY",
-      "ticker": "NU",
-      "allocation_pct": 11.72
-     }
-    ]
-   }
+  {
+    "date": "2026-12-04",
+    "agents": {
+      "claude_aggressive": {
+        "value": 10123.75,
+        "day_ret": -0.000384,
+        "cum_ret": 0.012375,
+        "cash_pct": 52.4,
+        "n_positions": 5,
+        "positions": [
+          "CELH",
+          "ERAS",
+          "IMVT",
+          "PENN",
+          "U"
+        ],
+        "max_drawdown": 0.000384,
+        "fills_today": [],
+        "pending_next_open": []
+      },
+      "random_control": {
+        "value": 10992.29,
+        "day_ret": 0.033002,
+        "cum_ret": 0.099229,
+        "cash_pct": 40.8,
+        "n_positions": 5,
+        "positions": [
+          "CPRI",
+          "GTLB",
+          "HPQ",
+          "PENN",
+          "RIOT"
+        ],
+        "max_drawdown": 0.0,
+        "fills_today": [
+          {
+            "action": "SELL",
+            "ticker": "CHPT",
+            "shares": 101.5859,
+            "price": 12.9108,
+            "trigger": "TAKE_PROFIT"
+          },
+          {
+            "action": "BUY",
+            "ticker": "RIOT",
+            "shares": 66.6537,
+            "price": 19.5595,
+            "trigger": "AGENT"
+          }
+        ],
+        "pending_next_open": [
+          {
+            "action": "SELL",
+            "ticker": "HPQ",
+            "allocation_pct": 100
+          },
+          {
+            "action": "BUY",
+            "ticker": "CLSK",
+            "allocation_pct": 9.57
+          },
+          {
+            "action": "BUY",
+            "ticker": "NU",
+            "allocation_pct": 11.72
+          }
+        ]
+      }
+    },
+    "spy": {
+      "value": 9673.04,
+      "cum_ret": -0.032696
+    }
   },
-  "spy": {
-   "value": 9673.04,
-   "cum_ret": -0.032696
-  }
- },
- {
-  "date": "2026-12-15",
-  "agents": {
-   "claude_aggressive": {
-    "value": 10004.32,
-    "day_ret": -0.011797,
-    "cum_ret": 0.000432,
-    "cash_pct": 53.0,
-    "n_positions": 5,
-    "positions": [
-     "CELH",
-     "ERAS",
-     "IMVT",
-     "PENN",
-     "U"
-    ],
-    "max_drawdown": 0.012176,
-    "fills_today": [],
-    "pending_next_open": []
-   },
-   "random_control": {
-    "value": 10431.42,
-    "day_ret": -0.051023,
-    "cum_ret": 0.043142,
-    "cash_pct": 51.4,
-    "n_positions": 4,
-    "positions": [
-     "CLSK",
-     "GTLB",
-     "NU",
-     "PENN"
-    ],
-    "max_drawdown": 0.051023,
-    "fills_today": [
-     {
-      "action": "SELL",
-      "ticker": "HPQ",
-      "shares": 47.5375,
-      "price": 27.5424,
-      "trigger": "STOP_LOSS"
-     },
-     {
-      "action": "SELL",
-      "ticker": "CPRI",
-      "shares": 44.9779,
-      "price": 15.6843,
-      "trigger": "STOP_LOSS"
-     },
-     {
-      "action": "SELL",
-      "ticker": "RIOT",
-      "shares": 66.6537,
-      "price": 16.1538,
-      "trigger": "STOP_LOSS"
-     },
-     {
-      "action": "BUY",
-      "ticker": "CLSK",
-      "shares": 237.9435,
-      "price": 4.1842,
-      "trigger": "AGENT"
-     },
-     {
-      "action": "BUY",
-      "ticker": "NU",
-      "shares": 97.2022,
-      "price": 12.5425,
-      "trigger": "AGENT"
-     }
-    ],
-    "pending_next_open": [
-     {
-      "action": "SELL",
-      "ticker": "GTLB",
-      "allocation_pct": 100
-     },
-     {
-      "action": "SELL",
-      "ticker": "CLSK",
-      "allocation_pct": 100
-     },
-     {
-      "action": "SELL",
-      "ticker": "NU",
-      "allocation_pct": 100
-     },
-     {
-      "action": "BUY",
-      "ticker": "IONQ",
-      "allocation_pct": 10.0
-     },
-     {
-      "action": "BUY",
-      "ticker": "HPQ",
-      "allocation_pct": 5.75
-     },
-     {
-      "action": "BUY",
-      "ticker": "ERAS",
-      "allocation_pct": 6.65
-     }
-    ]
-   }
+  {
+    "date": "2026-12-15",
+    "agents": {
+      "claude_aggressive": {
+        "value": 10004.32,
+        "day_ret": -0.011797,
+        "cum_ret": 0.000432,
+        "cash_pct": 53.0,
+        "n_positions": 5,
+        "positions": [
+          "CELH",
+          "ERAS",
+          "IMVT",
+          "PENN",
+          "U"
+        ],
+        "max_drawdown": 0.012176,
+        "fills_today": [],
+        "pending_next_open": []
+      },
+      "random_control": {
+        "value": 10431.42,
+        "day_ret": -0.051023,
+        "cum_ret": 0.043142,
+        "cash_pct": 51.4,
+        "n_positions": 4,
+        "positions": [
+          "CLSK",
+          "GTLB",
+          "NU",
+          "PENN"
+        ],
+        "max_drawdown": 0.051023,
+        "fills_today": [
+          {
+            "action": "SELL",
+            "ticker": "HPQ",
+            "shares": 47.5375,
+            "price": 27.5424,
+            "trigger": "STOP_LOSS"
+          },
+          {
+            "action": "SELL",
+            "ticker": "CPRI",
+            "shares": 44.9779,
+            "price": 15.6843,
+            "trigger": "STOP_LOSS"
+          },
+          {
+            "action": "SELL",
+            "ticker": "RIOT",
+            "shares": 66.6537,
+            "price": 16.1538,
+            "trigger": "STOP_LOSS"
+          },
+          {
+            "action": "BUY",
+            "ticker": "CLSK",
+            "shares": 237.9435,
+            "price": 4.1842,
+            "trigger": "AGENT"
+          },
+          {
+            "action": "BUY",
+            "ticker": "NU",
+            "shares": 97.2022,
+            "price": 12.5425,
+            "trigger": "AGENT"
+          }
+        ],
+        "pending_next_open": [
+          {
+            "action": "SELL",
+            "ticker": "GTLB",
+            "allocation_pct": 100
+          },
+          {
+            "action": "SELL",
+            "ticker": "CLSK",
+            "allocation_pct": 100
+          },
+          {
+            "action": "SELL",
+            "ticker": "NU",
+            "allocation_pct": 100
+          },
+          {
+            "action": "BUY",
+            "ticker": "IONQ",
+            "allocation_pct": 10.0
+          },
+          {
+            "action": "BUY",
+            "ticker": "HPQ",
+            "allocation_pct": 5.75
+          },
+          {
+            "action": "BUY",
+            "ticker": "ERAS",
+            "allocation_pct": 6.65
+          }
+        ]
+      }
+    },
+    "spy": {
+      "value": 9148.12,
+      "cum_ret": -0.085188
+    }
   },
-  "spy": {
-   "value": 9148.12,
-   "cum_ret": -0.085188
-  }
- },
- {
-  "date": "2026-12-16",
-  "agents": {
-   "claude_aggressive": {
-    "value": 9923.71,
-    "day_ret": -0.008058,
-    "cum_ret": -0.007629,
-    "cash_pct": 53.4,
-    "n_positions": 5,
-    "positions": [
-     "CELH",
-     "ERAS",
-     "IMVT",
-     "PENN",
-     "U"
-    ],
-    "max_drawdown": 0.020136,
-    "fills_today": [],
-    "pending_next_open": []
-   },
-   "random_control": {
-    "value": 10432.85,
-    "day_ret": 0.000136,
-    "cum_ret": 0.043285,
-    "cash_pct": 88.6,
-    "n_positions": 1,
-    "positions": [
-     "PENN"
-    ],
-    "max_drawdown": 0.050894,
-    "fills_today": [
-     {
-      "action": "SELL",
-      "ticker": "GTLB",
-      "shares": 33.1067,
-      "price": 49.25,
-      "trigger": "AGENT"
-     },
-     {
-      "action": "SELL",
-      "ticker": "CLSK",
-      "shares": 237.9435,
-      "price": 4.46,
-      "trigger": "AGENT"
-     },
-     {
-      "action": "SELL",
-      "ticker": "NU",
-      "shares": 97.2022,
-      "price": 12.32,
-      "trigger": "AGENT"
-     }
-    ],
-    "pending_next_open": []
-   }
+  {
+    "date": "2026-12-16",
+    "agents": {
+      "claude_aggressive": {
+        "value": 9923.71,
+        "day_ret": -0.008058,
+        "cum_ret": -0.007629,
+        "cash_pct": 53.4,
+        "n_positions": 5,
+        "positions": [
+          "CELH",
+          "ERAS",
+          "IMVT",
+          "PENN",
+          "U"
+        ],
+        "max_drawdown": 0.020136,
+        "fills_today": [],
+        "pending_next_open": []
+      },
+      "random_control": {
+        "value": 10432.85,
+        "day_ret": 0.000136,
+        "cum_ret": 0.043285,
+        "cash_pct": 88.6,
+        "n_positions": 1,
+        "positions": [
+          "PENN"
+        ],
+        "max_drawdown": 0.050894,
+        "fills_today": [
+          {
+            "action": "SELL",
+            "ticker": "GTLB",
+            "shares": 33.1067,
+            "price": 49.25,
+            "trigger": "AGENT"
+          },
+          {
+            "action": "SELL",
+            "ticker": "CLSK",
+            "shares": 237.9435,
+            "price": 4.46,
+            "trigger": "AGENT"
+          },
+          {
+            "action": "SELL",
+            "ticker": "NU",
+            "shares": 97.2022,
+            "price": 12.32,
+            "trigger": "AGENT"
+          }
+        ],
+        "pending_next_open": []
+      }
+    },
+    "spy": {
+      "value": 9248.83,
+      "cum_ret": -0.075117
+    }
   },
-  "spy": {
-   "value": 9248.83,
-   "cum_ret": -0.075117
-  }
- },
- {
-  "date": "2026-12-17",
-  "agents": {
-   "claude_aggressive": {
-    "value": 10036.04,
-    "day_ret": 0.01132,
-    "cum_ret": 0.003604,
-    "cash_pct": 52.8,
-    "n_positions": 5,
-    "positions": [
-     "CELH",
-     "ERAS",
-     "IMVT",
-     "PENN",
-     "U"
-    ],
-    "max_drawdown": 0.009044,
-    "fills_today": [],
-    "pending_next_open": []
-   },
-   "random_control": {
-    "value": 10471.3,
-    "day_ret": 0.003686,
-    "cum_ret": 0.04713,
-    "cash_pct": 88.3,
-    "n_positions": 1,
-    "positions": [
-     "PENN"
-    ],
-    "max_drawdown": 0.047395,
-    "fills_today": [],
-    "pending_next_open": [
-     {
-      "action": "BUY",
-      "ticker": "SOFI",
-      "allocation_pct": 13.9
-     }
-    ]
-   }
+  {
+    "date": "2026-12-17",
+    "agents": {
+      "claude_aggressive": {
+        "value": 10036.04,
+        "day_ret": 0.01132,
+        "cum_ret": 0.003604,
+        "cash_pct": 52.8,
+        "n_positions": 5,
+        "positions": [
+          "CELH",
+          "ERAS",
+          "IMVT",
+          "PENN",
+          "U"
+        ],
+        "max_drawdown": 0.009044,
+        "fills_today": [],
+        "pending_next_open": []
+      },
+      "random_control": {
+        "value": 10471.3,
+        "day_ret": 0.003686,
+        "cum_ret": 0.04713,
+        "cash_pct": 88.3,
+        "n_positions": 1,
+        "positions": [
+          "PENN"
+        ],
+        "max_drawdown": 0.047395,
+        "fills_today": [],
+        "pending_next_open": [
+          {
+            "action": "BUY",
+            "ticker": "SOFI",
+            "allocation_pct": 13.9
+          }
+        ]
+      }
+    },
+    "spy": {
+      "value": 9554.27,
+      "cum_ret": -0.044573
+    }
   },
-  "spy": {
-   "value": 9554.27,
-   "cum_ret": -0.044573
-  }
- },
- {
-  "date": "2026-12-18",
-  "agents": {
-   "claude_aggressive": {
-    "value": 10140.58,
-    "day_ret": 0.010416,
-    "cum_ret": 0.014058,
-    "cash_pct": 52.3,
-    "n_positions": 5,
-    "positions": [
-     "CELH",
-     "ERAS",
-     "IMVT",
-     "PENN",
-     "U"
-    ],
-    "max_drawdown": 0.0,
-    "fills_today": [],
-    "pending_next_open": []
-   },
-   "random_control": {
-    "value": 10461.36,
-    "day_ret": -0.00095,
-    "cum_ret": 0.046136,
-    "cash_pct": 88.4,
-    "n_positions": 1,
-    "positions": [
-     "PENN"
-    ],
-    "max_drawdown": 0.0483,
-    "fills_today": [],
-    "pending_next_open": [
-     {
-      "action": "BUY",
-      "ticker": "PTON",
-      "allocation_pct": 5.59
-     }
-    ]
-   }
+  {
+    "date": "2026-12-18",
+    "agents": {
+      "claude_aggressive": {
+        "value": 10140.58,
+        "day_ret": 0.010416,
+        "cum_ret": 0.014058,
+        "cash_pct": 52.3,
+        "n_positions": 5,
+        "positions": [
+          "CELH",
+          "ERAS",
+          "IMVT",
+          "PENN",
+          "U"
+        ],
+        "max_drawdown": 0.0,
+        "fills_today": [],
+        "pending_next_open": []
+      },
+      "random_control": {
+        "value": 10461.36,
+        "day_ret": -0.00095,
+        "cum_ret": 0.046136,
+        "cash_pct": 88.4,
+        "n_positions": 1,
+        "positions": [
+          "PENN"
+        ],
+        "max_drawdown": 0.0483,
+        "fills_today": [],
+        "pending_next_open": [
+          {
+            "action": "BUY",
+            "ticker": "PTON",
+            "allocation_pct": 5.59
+          }
+        ]
+      }
+    },
+    "spy": {
+      "value": 9695.38,
+      "cum_ret": -0.030462
+    }
   },
-  "spy": {
-   "value": 9695.38,
-   "cum_ret": -0.030462
-  }
- },
- {
-  "date": "2026-12-21",
-  "agents": {
-   "claude_aggressive": {
-    "value": 10138.82,
-    "day_ret": -0.000173,
-    "cum_ret": 0.013882,
-    "cash_pct": 52.3,
-    "n_positions": 5,
-    "positions": [
-     "CELH",
-     "ERAS",
-     "IMVT",
-     "PENN",
-     "U"
-    ],
-    "max_drawdown": 0.000173,
-    "fills_today": [],
-    "pending_next_open": []
-   },
-   "random_control": {
-    "value": 10475.07,
-    "day_ret": 0.001311,
-    "cum_ret": 0.047507,
-    "cash_pct": 83.0,
-    "n_positions": 2,
-    "positions": [
-     "PENN",
-     "PTON"
-    ],
-    "max_drawdown": 0.047052,
-    "fills_today": [
-     {
-      "action": "BUY",
-      "ticker": "PTON",
-      "shares": 95.4609,
-      "price": 5.8558,
-      "trigger": "AGENT"
-     }
-    ],
-    "pending_next_open": [
-     {
-      "action": "BUY",
-      "ticker": "LCID",
-      "allocation_pct": 14.94
-     },
-     {
-      "action": "BUY",
-      "ticker": "RGTI",
-      "allocation_pct": 13.96
-     },
-     {
-      "action": "BUY",
-      "ticker": "SNAP",
-      "allocation_pct": 13.03
-     }
-    ]
-   }
+  {
+    "date": "2026-12-21",
+    "agents": {
+      "claude_aggressive": {
+        "value": 10138.82,
+        "day_ret": -0.000173,
+        "cum_ret": 0.013882,
+        "cash_pct": 52.3,
+        "n_positions": 5,
+        "positions": [
+          "CELH",
+          "ERAS",
+          "IMVT",
+          "PENN",
+          "U"
+        ],
+        "max_drawdown": 0.000173,
+        "fills_today": [],
+        "pending_next_open": []
+      },
+      "random_control": {
+        "value": 10475.07,
+        "day_ret": 0.001311,
+        "cum_ret": 0.047507,
+        "cash_pct": 83.0,
+        "n_positions": 2,
+        "positions": [
+          "PENN",
+          "PTON"
+        ],
+        "max_drawdown": 0.047052,
+        "fills_today": [
+          {
+            "action": "BUY",
+            "ticker": "PTON",
+            "shares": 95.4609,
+            "price": 5.8558,
+            "trigger": "AGENT"
+          }
+        ],
+        "pending_next_open": [
+          {
+            "action": "BUY",
+            "ticker": "LCID",
+            "allocation_pct": 14.94
+          },
+          {
+            "action": "BUY",
+            "ticker": "RGTI",
+            "allocation_pct": 13.96
+          },
+          {
+            "action": "BUY",
+            "ticker": "SNAP",
+            "allocation_pct": 13.03
+          }
+        ]
+      }
+    },
+    "spy": {
+      "value": 9749.89,
+      "cum_ret": -0.025011
+    }
   },
-  "spy": {
-   "value": 9749.89,
-   "cum_ret": -0.025011
-  }
- },
- {
-  "date": "2026-12-22",
-  "agents": {
-   "claude_aggressive": {
-    "value": 10013.12,
-    "day_ret": -0.012398,
-    "cum_ret": 0.001312,
-    "cash_pct": 52.9,
-    "n_positions": 5,
-    "positions": [
-     "CELH",
-     "ERAS",
-     "IMVT",
-     "PENN",
-     "U"
-    ],
-    "max_drawdown": 0.012569,
-    "fills_today": [],
-    "pending_next_open": []
-   },
-   "random_control": {
-    "value": 10385.11,
-    "day_ret": -0.008588,
-    "cum_ret": 0.038511,
-    "cash_pct": 83.7,
-    "n_positions": 2,
-    "positions": [
-     "PENN",
-     "PTON"
-    ],
-    "max_drawdown": 0.055236,
-    "fills_today": [],
-    "pending_next_open": [
-     {
-      "action": "BUY",
-      "ticker": "PLUG",
-      "allocation_pct": 5.31
-     }
-    ]
-   }
+  {
+    "date": "2026-12-22",
+    "agents": {
+      "claude_aggressive": {
+        "value": 10013.12,
+        "day_ret": -0.012398,
+        "cum_ret": 0.001312,
+        "cash_pct": 52.9,
+        "n_positions": 5,
+        "positions": [
+          "CELH",
+          "ERAS",
+          "IMVT",
+          "PENN",
+          "U"
+        ],
+        "max_drawdown": 0.012569,
+        "fills_today": [],
+        "pending_next_open": []
+      },
+      "random_control": {
+        "value": 10385.11,
+        "day_ret": -0.008588,
+        "cum_ret": 0.038511,
+        "cash_pct": 83.7,
+        "n_positions": 2,
+        "positions": [
+          "PENN",
+          "PTON"
+        ],
+        "max_drawdown": 0.055236,
+        "fills_today": [],
+        "pending_next_open": [
+          {
+            "action": "BUY",
+            "ticker": "PLUG",
+            "allocation_pct": 5.31
+          }
+        ]
+      }
+    },
+    "spy": {
+      "value": 9712.84,
+      "cum_ret": -0.028716
+    }
   },
-  "spy": {
-   "value": 9712.84,
-   "cum_ret": -0.028716
-  }
- },
- {
-  "date": "2026-12-23",
-  "agents": {
-   "claude_aggressive": {
-    "value": 10130.84,
-    "day_ret": 0.011756,
-    "cum_ret": 0.013084,
-    "cash_pct": 52.3,
-    "n_positions": 5,
-    "positions": [
-     "CELH",
-     "ERAS",
-     "IMVT",
-     "PENN",
-     "U"
-    ],
-    "max_drawdown": 0.000961,
-    "fills_today": [],
-    "pending_next_open": []
-   },
-   "random_control": {
-    "value": 10400.49,
-    "day_ret": 0.001481,
-    "cum_ret": 0.040049,
-    "cash_pct": 83.5,
-    "n_positions": 2,
-    "positions": [
-     "PENN",
-     "PTON"
-    ],
-    "max_drawdown": 0.053837,
-    "fills_today": [],
-    "pending_next_open": [
-     {
-      "action": "BUY",
-      "ticker": "RIOT",
-      "allocation_pct": 13.8
-     }
-    ]
-   }
+  {
+    "date": "2026-12-23",
+    "agents": {
+      "claude_aggressive": {
+        "value": 10130.84,
+        "day_ret": 0.011756,
+        "cum_ret": 0.013084,
+        "cash_pct": 52.3,
+        "n_positions": 5,
+        "positions": [
+          "CELH",
+          "ERAS",
+          "IMVT",
+          "PENN",
+          "U"
+        ],
+        "max_drawdown": 0.000961,
+        "fills_today": [],
+        "pending_next_open": []
+      },
+      "random_control": {
+        "value": 10400.49,
+        "day_ret": 0.001481,
+        "cum_ret": 0.040049,
+        "cash_pct": 83.5,
+        "n_positions": 2,
+        "positions": [
+          "PENN",
+          "PTON"
+        ],
+        "max_drawdown": 0.053837,
+        "fills_today": [],
+        "pending_next_open": [
+          {
+            "action": "BUY",
+            "ticker": "RIOT",
+            "allocation_pct": 13.8
+          }
+        ]
+      }
+    },
+    "spy": {
+      "value": 9789.35,
+      "cum_ret": -0.021065
+    }
   },
-  "spy": {
-   "value": 9789.35,
-   "cum_ret": -0.021065
-  }
- },
- {
-  "date": "2026-12-24",
-  "agents": {
-   "claude_aggressive": {
-    "value": 10140.2,
-    "day_ret": 0.000924,
-    "cum_ret": 0.01402,
-    "cash_pct": 52.3,
-    "n_positions": 5,
-    "positions": [
-     "CELH",
-     "ERAS",
-     "IMVT",
-     "PENN",
-     "U"
-    ],
-    "max_drawdown": 3.7e-05,
-    "fills_today": [],
-    "pending_next_open": []
-   },
-   "random_control": {
-    "value": 10395.56,
-    "day_ret": -0.000474,
-    "cum_ret": 0.039556,
-    "cash_pct": 83.6,
-    "n_positions": 2,
-    "positions": [
-     "PENN",
-     "PTON"
-    ],
-    "max_drawdown": 0.054286,
-    "fills_today": [],
-    "pending_next_open": [
-     {
-      "action": "BUY",
-      "ticker": "OPEN",
-      "allocation_pct": 14.98
-     }
-    ]
-   }
+  {
+    "date": "2026-12-24",
+    "agents": {
+      "claude_aggressive": {
+        "value": 10140.2,
+        "day_ret": 0.000924,
+        "cum_ret": 0.01402,
+        "cash_pct": 52.3,
+        "n_positions": 5,
+        "positions": [
+          "CELH",
+          "ERAS",
+          "IMVT",
+          "PENN",
+          "U"
+        ],
+        "max_drawdown": 3.7e-05,
+        "fills_today": [],
+        "pending_next_open": []
+      },
+      "random_control": {
+        "value": 10395.56,
+        "day_ret": -0.000474,
+        "cum_ret": 0.039556,
+        "cash_pct": 83.6,
+        "n_positions": 2,
+        "positions": [
+          "PENN",
+          "PTON"
+        ],
+        "max_drawdown": 0.054286,
+        "fills_today": [],
+        "pending_next_open": [
+          {
+            "action": "BUY",
+            "ticker": "OPEN",
+            "allocation_pct": 14.98
+          }
+        ]
+      }
+    },
+    "spy": {
+      "value": 9866.52,
+      "cum_ret": -0.013348
+    }
   },
-  "spy": {
-   "value": 9866.52,
-   "cum_ret": -0.013348
-  }
- },
- {
-  "date": "2026-12-28",
-  "agents": {
-   "claude_aggressive": {
-    "value": 10092.82,
-    "day_ret": -0.004673,
-    "cum_ret": 0.009282,
-    "cash_pct": 52.5,
-    "n_positions": 5,
-    "positions": [
-     "CELH",
-     "ERAS",
-     "IMVT",
-     "PENN",
-     "U"
-    ],
-    "max_drawdown": 0.00471,
-    "fills_today": [],
-    "pending_next_open": []
-   },
-   "random_control": {
-    "value": 10420.23,
-    "day_ret": 0.002373,
-    "cum_ret": 0.042023,
-    "cash_pct": 83.4,
-    "n_positions": 2,
-    "positions": [
-     "PENN",
-     "PTON"
-    ],
-    "max_drawdown": 0.052042,
-    "fills_today": [],
-    "pending_next_open": [
-     {
-      "action": "SELL",
-      "ticker": "PTON",
-      "allocation_pct": 100
-     },
-     {
-      "action": "BUY",
-      "ticker": "PENN",
-      "allocation_pct": 14.36
-     },
-     {
-      "action": "BUY",
-      "ticker": "BEAM",
-      "allocation_pct": 14.05
-     }
-    ]
-   }
+  {
+    "date": "2026-12-28",
+    "agents": {
+      "claude_aggressive": {
+        "value": 10092.82,
+        "day_ret": -0.004673,
+        "cum_ret": 0.009282,
+        "cash_pct": 52.5,
+        "n_positions": 5,
+        "positions": [
+          "CELH",
+          "ERAS",
+          "IMVT",
+          "PENN",
+          "U"
+        ],
+        "max_drawdown": 0.00471,
+        "fills_today": [],
+        "pending_next_open": []
+      },
+      "random_control": {
+        "value": 10420.23,
+        "day_ret": 0.002373,
+        "cum_ret": 0.042023,
+        "cash_pct": 83.4,
+        "n_positions": 2,
+        "positions": [
+          "PENN",
+          "PTON"
+        ],
+        "max_drawdown": 0.052042,
+        "fills_today": [],
+        "pending_next_open": [
+          {
+            "action": "SELL",
+            "ticker": "PTON",
+            "allocation_pct": 100
+          },
+          {
+            "action": "BUY",
+            "ticker": "PENN",
+            "allocation_pct": 14.36
+          },
+          {
+            "action": "BUY",
+            "ticker": "BEAM",
+            "allocation_pct": 14.05
+          }
+        ]
+      }
+    },
+    "spy": {
+      "value": 9844.53,
+      "cum_ret": -0.015547
+    }
   },
-  "spy": {
-   "value": 9844.53,
-   "cum_ret": -0.015547
-  }
- },
- {
-  "date": "2026-12-29",
-  "agents": {
-   "claude_aggressive": {
-    "value": 10052.09,
-    "day_ret": -0.004035,
-    "cum_ret": 0.005209,
-    "cash_pct": 52.7,
-    "n_positions": 5,
-    "positions": [
-     "CELH",
-     "ERAS",
-     "IMVT",
-     "PENN",
-     "U"
-    ],
-    "max_drawdown": 0.008726,
-    "fills_today": [],
-    "pending_next_open": []
-   },
-   "random_control": {
-    "value": 10412.75,
-    "day_ret": -0.000718,
-    "cum_ret": 0.041275,
-    "cash_pct": 88.7,
-    "n_positions": 1,
-    "positions": [
-     "PENN"
-    ],
-    "max_drawdown": 0.052722,
-    "fills_today": [
-     {
-      "action": "SELL",
-      "ticker": "PTON",
-      "shares": 95.4609,
-      "price": 5.68,
-      "trigger": "AGENT"
-     }
-    ],
-    "pending_next_open": []
-   }
+  {
+    "date": "2026-12-29",
+    "agents": {
+      "claude_aggressive": {
+        "value": 10052.09,
+        "day_ret": -0.004035,
+        "cum_ret": 0.005209,
+        "cash_pct": 52.7,
+        "n_positions": 5,
+        "positions": [
+          "CELH",
+          "ERAS",
+          "IMVT",
+          "PENN",
+          "U"
+        ],
+        "max_drawdown": 0.008726,
+        "fills_today": [],
+        "pending_next_open": []
+      },
+      "random_control": {
+        "value": 10412.75,
+        "day_ret": -0.000718,
+        "cum_ret": 0.041275,
+        "cash_pct": 88.7,
+        "n_positions": 1,
+        "positions": [
+          "PENN"
+        ],
+        "max_drawdown": 0.052722,
+        "fills_today": [
+          {
+            "action": "SELL",
+            "ticker": "PTON",
+            "shares": 95.4609,
+            "price": 5.68,
+            "trigger": "AGENT"
+          }
+        ],
+        "pending_next_open": []
+      }
+    },
+    "spy": {
+      "value": 9813.74,
+      "cum_ret": -0.018626
+    }
   },
-  "spy": {
-   "value": 9813.74,
-   "cum_ret": -0.018626
-  }
- },
- {
-  "date": "2026-12-30",
-  "agents": {
-   "claude_aggressive": {
-    "value": 9969.14,
-    "day_ret": -0.008253,
-    "cum_ret": -0.003086,
-    "cash_pct": 53.2,
-    "n_positions": 5,
-    "positions": [
-     "CELH",
-     "ERAS",
-     "IMVT",
-     "PENN",
-     "U"
-    ],
-    "max_drawdown": 0.016907,
-    "fills_today": [],
-    "pending_next_open": []
-   },
-   "random_control": {
-    "value": 10367.66,
-    "day_ret": -0.00433,
-    "cum_ret": 0.036766,
-    "cash_pct": 89.0,
-    "n_positions": 1,
-    "positions": [
-     "PENN"
-    ],
-    "max_drawdown": 0.056824,
-    "fills_today": [],
-    "pending_next_open": [
-     {
-      "action": "BUY",
-      "ticker": "RIOT",
-      "allocation_pct": 5.63
-     },
-     {
-      "action": "BUY",
-      "ticker": "CHPT",
-      "allocation_pct": 7.8
-     }
-    ]
-   }
+  {
+    "date": "2026-12-30",
+    "agents": {
+      "claude_aggressive": {
+        "value": 9969.14,
+        "day_ret": -0.008253,
+        "cum_ret": -0.003086,
+        "cash_pct": 53.2,
+        "n_positions": 5,
+        "positions": [
+          "CELH",
+          "ERAS",
+          "IMVT",
+          "PENN",
+          "U"
+        ],
+        "max_drawdown": 0.016907,
+        "fills_today": [],
+        "pending_next_open": []
+      },
+      "random_control": {
+        "value": 10367.66,
+        "day_ret": -0.00433,
+        "cum_ret": 0.036766,
+        "cash_pct": 89.0,
+        "n_positions": 1,
+        "positions": [
+          "PENN"
+        ],
+        "max_drawdown": 0.056824,
+        "fills_today": [],
+        "pending_next_open": [
+          {
+            "action": "BUY",
+            "ticker": "RIOT",
+            "allocation_pct": 5.63
+          },
+          {
+            "action": "BUY",
+            "ticker": "CHPT",
+            "allocation_pct": 7.8
+          }
+        ]
+      }
+    },
+    "spy": {
+      "value": 9724.97,
+      "cum_ret": -0.027503
+    }
   },
-  "spy": {
-   "value": 9724.97,
-   "cum_ret": -0.027503
+  {
+    "date": "2026-12-31",
+    "agents": {
+      "claude_aggressive": {
+        "value": 9969.13,
+        "day_ret": -0.012254,
+        "cum_ret": -0.003087,
+        "cash_pct": 53.2,
+        "n_positions": 5,
+        "positions": [
+          "CELH",
+          "ERAS",
+          "IMVT",
+          "PENN",
+          "U"
+        ],
+        "max_drawdown": 0.017454,
+        "fills_today": [],
+        "pending_next_open": []
+      },
+      "random_control": {
+        "value": 9932.62,
+        "day_ret": -0.006738,
+        "cum_ret": -0.006738,
+        "cash_pct": 87.2,
+        "n_positions": 2,
+        "positions": [
+          "CHPT",
+          "RIOT"
+        ],
+        "max_drawdown": 0.006738,
+        "fills_today": [
+          {
+            "action": "BUY",
+            "ticker": "RIOT",
+            "shares": 31.2465,
+            "price": 18.018,
+            "trigger": "AGENT"
+          },
+          {
+            "action": "BUY",
+            "ticker": "CHPT",
+            "shares": 62.1355,
+            "price": 12.5525,
+            "trigger": "AGENT"
+          }
+        ],
+        "pending_next_open": [
+          {
+            "action": "SELL",
+            "ticker": "CHPT",
+            "allocation_pct": 100
+          },
+          {
+            "action": "BUY",
+            "ticker": "WBD",
+            "allocation_pct": 12.79
+          },
+          {
+            "action": "BUY",
+            "ticker": "AFRM",
+            "allocation_pct": 13.06
+          }
+        ]
+      }
+    },
+    "spy": {
+      "value": 9724.97,
+      "cum_ret": -0.027503
+    }
   }
- }
 ]

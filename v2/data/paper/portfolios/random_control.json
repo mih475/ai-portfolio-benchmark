@@ -1,36 +1,71 @@
 {
   "agent_id": "random_control",
-  "cash": 10000.0,
+  "cash": 8657.04,
   "starting_capital": 10000.0,
   "peak_value": 10000.0,
-  "max_drawdown": 0.0,
-  "last_value": 10000.0,
-  "positions": {},
+  "max_drawdown": 0.006738,
+  "last_value": 9932.62,
+  "positions": {
+    "RIOT": {
+      "ticker": "RIOT",
+      "shares": 31.246531,
+      "entry_price": 18.018,
+      "entry_date": "2026-12-31",
+      "stop_loss_price": 17.2973,
+      "take_profit_price": null,
+      "current_price": 17.0,
+      "unrealized_pnl": -31.80896855800002,
+      "unrealized_pnl_pct": -0.05649905649905654
+    },
+    "CHPT": {
+      "ticker": "CHPT",
+      "shares": 62.135521,
+      "entry_price": 12.5525,
+      "entry_date": "2026-12-31",
+      "stop_loss_price": 12.0504,
+      "take_profit_price": 14.3726,
+      "current_price": 11.979999542236328,
+      "unrealized_pnl": -35.57261421588426,
+      "unrealized_pnl_pct": -0.04560848100089003
+    }
+  },
   "pending_orders": [
     {
-      "action": "BUY",
-      "ticker": "RIOT",
-      "allocation_pct": 5.63,
+      "action": "SELL",
+      "ticker": "CHPT",
+      "allocation_pct": 100,
       "order_type": "MARKET",
       "limit_price": null,
-      "stop_loss_pct": 4.0,
+      "stop_loss_pct": 10,
       "take_profit_pct": null,
-      "reason": "Randomly selected from liquid universe.",
-      "submitted_date": "2026-12-30"
+      "reason": "Random control sell decision.",
+      "submitted_date": "2026-12-31"
     },
     {
       "action": "BUY",
-      "ticker": "CHPT",
-      "allocation_pct": 7.8,
+      "ticker": "WBD",
+      "allocation_pct": 12.79,
       "order_type": "MARKET",
       "limit_price": null,
-      "stop_loss_pct": 4.0,
-      "take_profit_pct": 14.5,
+      "stop_loss_pct": 14.0,
+      "take_profit_pct": 36.5,
       "reason": "Randomly selected from liquid universe.",
-      "submitted_date": "2026-12-30"
+      "submitted_date": "2026-12-31"
+    },
+    {
+      "action": "BUY",
+      "ticker": "AFRM",
+      "allocation_pct": 13.06,
+      "order_type": "MARKET",
+      "limit_price": null,
+      "stop_loss_pct": 11.7,
+      "take_profit_pct": null,
+      "reason": "Randomly selected from liquid universe.",
+      "submitted_date": "2026-12-31"
     }
   ],
   "daily_returns": [
-    0.0
+    0.0,
+    -0.006738
   ]
 }

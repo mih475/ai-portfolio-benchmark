@@ -1,11 +1,61 @@
 [
   {
-    "date": "2026-12-30",
-    "cash": 10000.0,
-    "positions": {},
-    "portfolio_value": 10000.0,
-    "daily_return": 0.0,
-    "cumulative_return": 0.0,
-    "transactions_today": []
+    "date": "2026-12-31",
+    "cash": 8657.04,
+    "positions": {
+      "RIOT": {
+        "ticker": "RIOT",
+        "shares": 31.246531,
+        "entry_price": 18.018,
+        "entry_date": "2026-12-31",
+        "stop_loss_price": 17.2973,
+        "take_profit_price": null,
+        "current_price": 17.0,
+        "unrealized_pnl": -31.80896855800002,
+        "unrealized_pnl_pct": -0.05649905649905654
+      },
+      "CHPT": {
+        "ticker": "CHPT",
+        "shares": 62.135521,
+        "entry_price": 12.5525,
+        "entry_date": "2026-12-31",
+        "stop_loss_price": 12.0504,
+        "take_profit_price": 14.3726,
+        "current_price": 11.979999542236328,
+        "unrealized_pnl": -35.57261421588426,
+        "unrealized_pnl_pct": -0.04560848100089003
+      }
+    },
+    "portfolio_value": 9932.62,
+    "daily_return": -0.006738,
+    "cumulative_return": -0.006738,
+    "transactions_today": [
+      {
+        "date": "2026-12-31",
+        "action": "BUY",
+        "ticker": "RIOT",
+        "shares": 31.246531,
+        "price": 18.018,
+        "total": 563.0,
+        "stop_loss": 17.2973,
+        "take_profit": null,
+        "reason": "Randomly selected from liquid universe.",
+        "trigger": "AGENT",
+        "order_type": "MARKET"
+      },
+      {
+        "date": "2026-12-31",
+        "action": "BUY",
+        "ticker": "CHPT",
+        "shares": 62.135521,
+        "price": 12.5525,
+        "total": 779.96,
+        "stop_loss": 12.0504,
+        "take_profit": 14.3726,
+        "reason": "Randomly selected from liquid universe.",
+        "trigger": "AGENT",
+        "order_type": "MARKET"
+      }
+    ]
   }
 ]
